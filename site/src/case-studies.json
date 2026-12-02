@@ -1,0 +1,673 @@
+{
+  "privateplates": {
+    "overview": "Private Plates Vancouver, a premium private chef service, needed a digital platform to showcase their services for busy families and special events. The goal was to create an elegant website that reflects their culinary expertise while making it easy for customers to book services.",
+    "role": "Lead UX/UI Designer & Web Developer",
+    "timeline": "3 Weeks",
+    "tools": "Figma, Adobe XD, HTML/CSS, JavaScript",
+    "challenges": [
+      {
+        "title": "Service Differentiation",
+        "problem": "Private Plates offers three distinct services (Weekly Meal Prep, Weddings & Events, Private Dining) that needed clear differentiation while maintaining a cohesive brand identity. Customers were confused about which service suited their needs.",
+        "solutionTitle": "Visual Service Cards",
+        "solution": "Created distinct visual cards for each service with unique icons, color coding, and clear value propositions. Implemented a service selection wizard in the booking form to guide users to the right service."
+      },
+      {
+        "title": "Mobile Booking Experience",
+        "problem": "With 75% of users accessing the site on mobile devices, the complex booking form with dietary preferences, scheduling, and service options needed to be simplified for mobile without losing functionality.",
+        "solutionTitle": "Progressive Mobile Form",
+        "solution": "Implemented a multi-step form with progress indicators, touch-friendly checkboxes, and conditional logic that shows/hides fields based on previous selections. Used native mobile inputs for dates and times."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research & Discovery",
+        "text": "Conducted user interviews with busy families and event planners in Vancouver to understand their needs, pain points, and decision-making process when hiring private chef services. Analyzed competitor websites and booking flows."
+      },
+      {
+        "title": "Information Architecture",
+        "text": "Structured the website to prioritize service discovery with clear pathways to booking. Key sections include Services, Process, Philosophy, Testimonials, and Contact. Created user flows for each service type."
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Developed low-fidelity wireframes focusing on service differentiation and mobile optimization. Created interactive prototypes to test the booking flow and service selection process with potential users."
+      },
+      {
+        "title": "Visual Design & Testing",
+        "text": "Implemented a sophisticated visual design reflecting the premium nature of private chef services. Used food photography, elegant typography, and a warm color palette. Conducted usability testing with Vancouver residents to refine the booking experience."
+      }
+    ],
+    "features": [
+      {
+        "title": "Service Differentiation",
+        "text": "Clear visual distinction between Weekly Meal Prep, Weddings & Events, and Private Dining services with tailored information and CTAs."
+      },
+      {
+        "title": "Mobile-Optimized Booking",
+        "text": "Multi-step form with progress indicators, touch-friendly inputs, and conditional logic for complex service requests."
+      },
+      {
+        "title": "Process Transparency",
+        "text": "4-step process visualization showing Consultation, Menu Creation, Execution, and Service stages to build trust."
+      },
+      {
+        "title": "Philosophy Integration",
+        "text": "Clear presentation of company values including Fresh & Seasonal, Global Inspiration, and Sustainability."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "42%",
+        "label": "Booking Increase",
+        "detail": "Within first 3 months"
+      },
+      {
+        "value": "68%",
+        "label": "Mobile Bookings",
+        "detail": "Of total bookings"
+      },
+      {
+        "value": "4.8/5",
+        "label": "User Satisfaction",
+        "detail": "Post-booking surveys"
+      }
+    ],
+    "learnings": [
+      "Service cards increased clarity and conversions",
+      "Mobile optimization drove 68% of bookings",
+      "Process transparency built customer trust",
+      "Multi-step form reduced abandonment rates",
+      "Vancouver customers value transparency in process",
+      "Mobile users need simplified but complete forms",
+      "Service differentiation is crucial for conversion",
+      "Food imagery significantly impacts engagement"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/privateplates-1.jpg",
+        "alt": "Design Mockups - Mobile"
+      },
+      {
+        "src": "/images/case-studies/privateplates-2.jpg",
+        "alt": "Private Plates Vancouver Website"
+      }
+    ]
+  },
+  "jumperzhang": {
+    "overview": "Jumper Zhang, an internationally recognized fashion designer, sought to establish a strong digital presence in the Canadian market. The goal was to create an e-commerce platform that reflects the brand's luxury aesthetic while providing a seamless shopping experience for Canadian customers.",
+    "role": "Lead UX/UI Designer & Web Developer",
+    "timeline": "1 Month",
+    "tools": "Figma, Google Analytics, Wix",
+    "challenges": [
+      {
+        "title": "Canadian Market Entry",
+        "problem": "Establishing a luxury fashion brand in the competitive Canadian market required understanding local shopping behaviors, preferences, and expectations. The brand needed to resonate with Canadian consumers while maintaining its international luxury appeal.",
+        "solutionTitle": "Localized UX Strategy",
+        "solution": "Implemented comprehensive market research and user testing with Canadian participants. Created localized content strategy including CAD pricing, Canadian size charts, and region-specific shipping information."
+      },
+      {
+        "title": "Mobile-First Luxury",
+        "problem": "With 65% of traffic coming from mobile devices, creating a premium luxury experience on small screens was challenging. Luxury brands traditionally focus on desktop experiences, but Canadian shoppers primarily browse on mobile.",
+        "solutionTitle": "Responsive Luxury Design",
+        "solution": "Developed mobile-first design system with touch-optimized interactions. Implemented progressive image loading, swipeable galleries, and streamlined checkout process specifically for mobile users."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research & Discovery",
+        "text": "Conducted comprehensive market research and competitor analysis in the Canadian luxury fashion e-commerce space. Interviewed potential customers to understand shopping behaviors and preferences."
+      },
+      {
+        "title": "Information Architecture",
+        "text": "Structured the platform to balance product discovery with brand storytelling. Key sections include Collections, Designer's Story, Lookbook, and localized Customer Care with Canadian policies."
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Developed low-fidelity wireframes focusing on clean, minimalist layouts that showcase products while maintaining easy navigation. Progressed to high-fidelity prototypes with brand visual elements."
+      },
+      {
+        "title": "Visual Design & Testing",
+        "text": "Implemented sophisticated visual design reflecting Jumper Zhang's brand identity with elegant typography, strategic color usage, and high-quality imagery. Conducted multiple rounds of user testing with Canadian participants."
+      }
+    ],
+    "features": [
+      {
+        "title": "Localized Shopping Experience",
+        "text": "CAD pricing, Canadian size charts, localized content, and region-specific shipping options tailored for Canadian customers."
+      },
+      {
+        "title": "Mobile-First Design",
+        "text": "Optimized for 65% mobile traffic with touch-friendly interfaces, fast loading, and streamlined mobile checkout."
+      },
+      {
+        "title": "Luxury Visual Design",
+        "text": "Sophisticated color palette, elegant typography, and high-quality imagery reflecting the brand's premium positioning."
+      },
+      {
+        "title": "Brand Story Integration",
+        "text": "Seamless integration of designer's narrative throughout the shopping journey for enhanced brand connection."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "3.8%",
+        "label": "Conversion Rate",
+        "detail": "Above luxury fashion average"
+      },
+      {
+        "value": "62%",
+        "label": "Mobile Sales",
+        "detail": "Of total revenue"
+      },
+      {
+        "value": "4.7/5",
+        "label": "Customer Satisfaction",
+        "detail": "Post-purchase surveys"
+      }
+    ],
+    "learnings": [
+      "Mobile-first approach drove 62% of sales",
+      "Localization significantly improved conversion",
+      "Luxury aesthetic maintained across all devices",
+      "Streamlined checkout reduced cart abandonment",
+      "Canadian shoppers value transparency in sizing",
+      "Luxury mobile experience requires careful spacing",
+      "Brand storytelling enhances product value",
+      "Local payment options build trust"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/jumperzhang-0.jpg",
+        "alt": "Wireframe - Homepage"
+      },
+      {
+        "src": "/images/case-studies/jumperzhang-1.jpg",
+        "alt": "Design Mockups - Desktop"
+      },
+      {
+        "src": "/images/case-studies/jumperzhang-2.jpg",
+        "alt": "Design Mockups - Mobile"
+      }
+    ]
+  },
+  "inplus": {
+    "overview": "IN PLUS ONE - Advanced Inventory System addresses the critical challenge restaurants face: 4-10% waste loss due to inefficient inventory management. The platform combines smart analytics with intuitive design to transform how restaurants manage their inventory.",
+    "role": "Lead UX/UI Designer",
+    "timeline": "1 Year",
+    "tools": "Figma, Notion, Google Analytics",
+    "challenges": [
+      {
+        "title": "Food Waste",
+        "problem": "Restaurants struggle with significant food waste due to spoiled ingredients and poor portion control. Without proper tracking systems, perishable items often expire before use, and inconsistent portion sizes lead to unnecessary overuse of ingredients.",
+        "solutionTitle": "IN+ Solution",
+        "solution": "IN+ implements smart expiration tracking and automated portion control recommendations. The system alerts staff when ingredients are approaching expiration and suggests menu items to prioritize."
+      },
+      {
+        "title": "Cost Management",
+        "problem": "Restaurant managers lack real-time visibility into inventory costs and fluctuations. Without accurate tracking, they can't identify cost-saving opportunities or detect unusual spending patterns.",
+        "solutionTitle": "IN+ Solution",
+        "solution": "Real-time cost tracking and predictive analytics provide immediate insights into spending patterns. The system automatically calculates ingredient costs per menu item and suggests optimal pricing strategies."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research & Discovery",
+        "text": "Conducted comprehensive user research with restaurant owners, chefs, and inventory managers. Analyzed existing inventory management solutions and identified key pain points through surveys and interviews."
+      },
+      {
+        "title": "Information Architecture",
+        "text": "Structured the platform around core modules: Dashboard, Inventory Management, Recipe & Costing, Multi-Platform Integration, and Analytics. Created user flows for each primary task."
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Developed low-fidelity wireframes to establish layout and user flow. Progressed to high-fidelity prototypes with interactive elements for usability testing and stakeholder feedback."
+      },
+      {
+        "title": "Visual Design & Testing",
+        "text": "Implemented a clean, professional design system with dark theme for prolonged use. Conducted multiple rounds of user testing to refine interactions and improve usability."
+      }
+    ],
+    "features": [
+      {
+        "title": "AI-Powered Dashboard",
+        "text": "Real-time KPIs, predictive analytics, and actionable insights. AI algorithms forecast inventory needs and identify optimization opportunities."
+      },
+      {
+        "title": "Multi-Platform Integration",
+        "text": "Seamlessly sync with Uber Eats, DoorDash, Deliveroo. Centralized management across all sales channels with platform-specific analytics."
+      },
+      {
+        "title": "Visual Recipe Management",
+        "text": "Photo-based standardized recipes with automated cost calculation. Track nutritional information and allergen data."
+      },
+      {
+        "title": "Smart Ordering System",
+        "text": "AI-driven purchase suggestions based on historical data and seasonal trends. Automated supplier price comparison."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "50-70%",
+        "label": "Reduction in Food Waste",
+        "detail": ""
+      },
+      {
+        "value": "30-40%",
+        "label": "Increase in Profit Margins",
+        "detail": ""
+      },
+      {
+        "value": "8-10 Hours",
+        "label": "Weekly Time Saved",
+        "detail": ""
+      }
+    ],
+    "learnings": [
+      "User-centered approach ensured real problem-solving",
+      "Rapid prototyping accelerated feedback cycles",
+      "Data-driven decisions validated design choices",
+      "Dark theme significantly improved user comfort",
+      "Technical integration with existing POS systems",
+      "User adoption from traditional methods",
+      "Performance optimization with large datasets",
+      "Balancing feature richness with simplicity"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/inplus-0.jpg",
+        "alt": "Wireframe 1"
+      },
+      {
+        "src": "/images/case-studies/inplus-1.jpg",
+        "alt": "IN+ Dashboard Preview"
+      },
+      {
+        "src": "/images/case-studies/inplus-2.jpg",
+        "alt": "Design 2"
+      }
+    ]
+  },
+  "livolab": {
+    "overview": "LivoLab is a premium online Pilates platform created for certified instructor Hacer Zorlu. The goal was to create an elegant website that showcases her expertise while making it easy for students to find the perfect Pilates package for their needs.",
+    "role": "Lead UX/UI Designer & Web Developer",
+    "timeline": "4 Weeks",
+    "tools": "Figma, Adobe XD, HTML/CSS, JavaScript",
+    "challenges": [
+      {
+        "title": "Service Tier Differentiation",
+        "problem": "LivoLab offers three distinct service tiers (Gold, Diamond, VIP) with different features, pricing, and target audiences. The challenge was to clearly differentiate these tiers while maintaining a cohesive brand identity.",
+        "solutionTitle": "Visual Package Cards",
+        "solution": "Created distinct visual cards for each service tier with clear feature lists, pricing, and highlighted benefits. Implemented a package quiz to guide users to the right service tier based on their needs and experience level."
+      },
+      {
+        "title": "Building Instructor Credibility",
+        "problem": "As an online platform, establishing trust and credibility for the instructor was crucial. Students needed to feel confident in Hacer's qualifications and teaching approach before committing to classes.",
+        "solutionTitle": "Comprehensive Instructor Profile",
+        "solution": "Developed an extensive \"About Me\" section showcasing Hacer's background, certifications, teaching philosophy, and specialization areas. Included a visual timeline of her training and certifications to build credibility."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research & Discovery",
+        "text": "Conducted user interviews with potential Pilates students in Turkey to understand their needs, concerns, and decision-making process when choosing online fitness programs. Analyzed competitor websites and pricing models."
+      },
+      {
+        "title": "Information Architecture",
+        "text": "Structured the website to prioritize service discovery with clear pathways to package selection. Key sections include Packages, About Me, Training, Pilates Information, and LIVO Philosophy. Created user flows for each service tier."
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Developed low-fidelity wireframes focusing on service tier differentiation and mobile optimization. Created interactive prototypes to test the package selection process and booking flow with potential users."
+      },
+      {
+        "title": "Visual Design & Testing",
+        "text": "Implemented a clean, wellness-focused visual design reflecting the premium nature of Pilates training. Used calming colors, elegant typography, and authentic imagery."
+      }
+    ],
+    "features": [
+      {
+        "title": "Service Tier Differentiation",
+        "text": "Clear visual distinction between Gold, Diamond, and VIP packages with tailored information, pricing, and CTAs for each target audience."
+      },
+      {
+        "title": "Instructor Credibility",
+        "text": "Comprehensive profile showcasing certifications, training timeline, specialization areas, and teaching philosophy to build trust."
+      },
+      {
+        "title": "Package Selection Quiz",
+        "text": "Interactive 5-step quiz that guides users to their ideal Pilates package based on experience, goals, and preferences."
+      },
+      {
+        "title": "LIVO Philosophy Integration",
+        "text": "Clear presentation of the LIVO brand philosophy - Life, Vitality, Oneness - creating emotional connection with potential students."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "38%",
+        "label": "Enrollment Increase",
+        "detail": "Within first 2 months"
+      },
+      {
+        "value": "4.9/5",
+        "label": "Satisfaction Rating",
+        "detail": "From student reviews"
+      },
+      {
+        "value": "65%",
+        "label": "Quiz Completion",
+        "detail": "Package selection tool"
+      }
+    ],
+    "learnings": [
+      "Package cards increased clarity and conversions",
+      "Interactive quiz drove 65% completion rate",
+      "Instructor profile built significant trust",
+      "LIVO philosophy created emotional connection",
+      "Turkish students value instructor credibility highly",
+      "Clear pricing tiers reduce decision paralysis",
+      "Interactive elements increase engagement",
+      "Wellness imagery impacts emotional response"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/livolab-1.jpg",
+        "alt": "Design Mockup - Desktop"
+      },
+      {
+        "src": "/images/case-studies/livolab-2.jpg",
+        "alt": "Design Mockup - Mobile"
+      }
+    ]
+  },
+  "hansgarden": {
+    "overview": "HANS' GARDEN is a premium olive oil brand based in the USA, offering high-quality, organic olive oils sourced from family-owned groves. The project involved creating a modern e-commerce website that reflects the brand's premium quality while providing an intuitive shopping experience.",
+    "role": "UX/UI Designer, Web Developer",
+    "timeline": "1 Month",
+    "tools": "Figma, Google Analytics, Wix",
+    "challenges": [
+      {
+        "title": "Premium Digital Experience",
+        "problem": "Creating a digital experience that conveys the premium quality of HANS' GARDEN olive oils was challenging. The website needed to reflect the brand's elegance and quality while remaining user-friendly and accessible.",
+        "solutionTitle": "Sophisticated Visual Design",
+        "solution": "Implemented a sophisticated color palette inspired by olive groves, elegant typography, and high-quality product photography. Created visual hierarchy that emphasizes product quality while maintaining usability."
+      },
+      {
+        "title": "Subscription Implementation",
+        "problem": "Implementing a flexible subscription model that encourages repeat purchases while providing customers with customization options. The challenge was balancing simplicity with flexibility.",
+        "solutionTitle": "Flexible Subscription System",
+        "solution": "Developed an intuitive subscription system with clear options for frequency, product selection, and customization. Implemented visual indicators of savings and benefits to encourage sign-ups."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research & Discovery",
+        "text": "Conducted market research on premium food and beverage e-commerce sites. Analyzed competitor strategies and identified opportunities for differentiation. Interviewed potential customers to understand shopping behaviors and expectations for premium food products."
+      },
+      {
+        "title": "Information Architecture",
+        "text": "Structured the platform to balance product discovery with brand storytelling. Key sections include Products, Our Story, Production Process, Recipes, and Subscription options. Focused on creating intuitive navigation that guides users from discovery to purchase."
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Developed low-fidelity wireframes focusing on clean, elegant layouts that showcase products while maintaining easy navigation. Progressed to high-fidelity prototypes with brand visual elements, focusing on creating a premium aesthetic."
+      },
+      {
+        "title": "Visual Design & Testing",
+        "text": "Implemented sophisticated visual design reflecting HANS' GARDEN's brand identity with elegant typography, strategic color usage, and high-quality imagery. Conducted multiple rounds of user testing to refine the shopping experience."
+      }
+    ],
+    "features": [
+      {
+        "title": "Premium Product Showcase",
+        "text": "Elegant product pages with zoom functionality, detailed descriptions, and pairing suggestions to enhance the shopping experience and convey product quality."
+      },
+      {
+        "title": "Mobile-First Design",
+        "text": "Fully responsive design optimized for all devices, with special attention to mobile shopping experience and checkout process."
+      },
+      {
+        "title": "Brand Story Integration",
+        "text": "Dedicated sections to tell the brand's story, production process, and family heritage behind the products, creating emotional connection with customers."
+      },
+      {
+        "title": "Flexible Subscription Model",
+        "text": "Intuitive subscription system allowing customers to receive regular deliveries with customizable frequency and product selection options."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "35%",
+        "label": "Sales Increase",
+        "detail": "Within first three months"
+      },
+      {
+        "value": "28%",
+        "label": "Cart Abandonment",
+        "detail": "Reduction rate"
+      },
+      {
+        "value": "42%",
+        "label": "Subscription Increase",
+        "detail": "More sign-ups vs previous"
+      }
+    ],
+    "learnings": [
+      "Premium aesthetic drove 35% sales increase",
+      "Subscription model improved retention",
+      "Mobile optimization enhanced user experience",
+      "Streamlined checkout reduced abandonment",
+      "Premium food shoppers value transparency",
+      "Subscription flexibility increases sign-ups",
+      "Brand storytelling enhances product value",
+      "High-quality imagery is crucial for premium products"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/hansgarden-0.jpg",
+        "alt": "Subscription challenge"
+      },
+      {
+        "src": "/images/case-studies/hansgarden-1.jpg",
+        "alt": "Design Mockups - Desktop"
+      },
+      {
+        "src": "/images/case-studies/hansgarden-2.jpg",
+        "alt": "Design Mockups - Mobile"
+      }
+    ]
+  },
+  "oak": {
+    "overview": "Oak is a premium camping equipment brand that needed a responsive e-commerce website to showcase their products and provide a seamless shopping experience across all devices. The project focused on creating an intuitive interface that caters to camping enthusiasts who value quality equipment and detailed product information.",
+    "role": "UX/UI Designer",
+    "timeline": "2 Months",
+    "tools": "Figma, Adobe Creative Suite",
+    "challenges": [
+      {
+        "title": "Mobile Experience",
+        "problem": "With 85% of traffic coming from mobile devices, the existing platform wasn't optimized for smaller screens. Complex navigation, slow loading times, and difficult checkout processes led to high bounce rates.",
+        "solutionTitle": "Oak Solution",
+        "solution": "Implemented a mobile-first responsive design with touch-friendly interfaces, optimized images, and streamlined checkout process. Created a progressive web app experience for faster loading."
+      },
+      {
+        "title": "Product Discovery",
+        "problem": "Users struggled to find specific camping gear due to poor categorization and filtering. Lack of detailed product information and comparisons made purchase decisions difficult.",
+        "solutionTitle": "Oak Solution",
+        "solution": "Developed intuitive category navigation with advanced filtering by activity, season, weight, and price. Added comprehensive product pages with 360° views, detailed specs, and customer reviews."
+      }
+    ],
+    "process": [
+      {
+        "title": "User Personas",
+        "text": "Developed detailed user personas representing camping enthusiasts who value quality equipment, detailed product information, and seamless shopping experiences across all devices."
+      },
+      {
+        "title": "User Journey Mapping",
+        "text": "Mapped the complete customer experience from discovery to purchase, highlighting key touchpoints and opportunities for improvement across the entire shopping journey."
+      },
+      {
+        "title": "Interactive Prototypes",
+        "text": "Interactive prototypes were developed to test user flows, navigation patterns, and key interactions before final implementation."
+      },
+      {
+        "title": "Usability Testing",
+        "text": "Multiple rounds of usability testing were conducted with target users to identify pain points and validate design decisions throughout the development process."
+      }
+    ],
+    "features": [
+      {
+        "title": "Product Discovery",
+        "text": "Intuitive category navigation and advanced filtering options by activity, season, weight, and price for easy product discovery."
+      },
+      {
+        "title": "Mobile-First Design",
+        "text": "Optimized for 85% mobile traffic with touch-friendly interfaces, fast loading, and progressive web app experience."
+      },
+      {
+        "title": "Streamlined Checkout",
+        "text": "Simplified checkout process with multiple payment options, guest checkout, and saved preferences for repeat customers."
+      },
+      {
+        "title": "Product Details",
+        "text": "Comprehensive product information with high-quality images, 360° views, detailed specs, and authentic customer reviews."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "35%",
+        "label": "Increase in Mobile Conversions",
+        "detail": ""
+      },
+      {
+        "value": "28%",
+        "label": "Reduction in Cart Abandonment",
+        "detail": ""
+      },
+      {
+        "value": "4.1%",
+        "label": "Overall Conversion Rate",
+        "detail": ""
+      }
+    ],
+    "learnings": [
+      "35% increase in mobile conversions",
+      "28% reduction in cart abandonment",
+      "Improved user satisfaction scores",
+      "Faster checkout completion times",
+      "Importance of mobile optimization",
+      "Value of comprehensive product information",
+      "Impact of streamlined checkout process",
+      "Benefits of consistent design system"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/oak-0.jpg",
+        "alt": "Wireframe"
+      },
+      {
+        "src": "/images/case-studies/oak-1.jpg",
+        "alt": "Design Mockup 1"
+      },
+      {
+        "src": "/images/case-studies/oak-2.jpg",
+        "alt": "Design Mockup 2"
+      }
+    ]
+  },
+  "dcticket": {
+    "overview": "DC Ticket is a mobile application designed to simplify the process of finding, contesting, and paying parking tickets in Washington DC. The app provides a user-friendly interface that helps citizens manage their parking violations efficiently.",
+    "role": "UX/UI Designer",
+    "timeline": "2 Months",
+    "tools": "Figma, Google Analytics",
+    "challenges": [
+      {
+        "title": "Fragmented Information",
+        "problem": "Users had to visit multiple websites and use different systems to find, contest, and pay parking tickets, creating confusion and frustration.",
+        "solutionTitle": "Unified Dashboard",
+        "solution": "Created a single dashboard that shows all tickets, their statuses, and provides unified actions for contesting, paying, or viewing details."
+      },
+      {
+        "title": "Complex Contest Process",
+        "problem": "The current process to contest a ticket was confusing, required multiple steps, and users often abandoned the process midway.",
+        "solutionTitle": "Simplified Contest Flow",
+        "solution": "Implemented a step-by-step guided contest process with clear instructions, progress tracking, and easy evidence upload."
+      }
+    ],
+    "process": [
+      {
+        "title": "Research Methodology",
+        "text": "To understand the pain points and needs of users dealing with parking tickets, I conducted:"
+      },
+      {
+        "title": "Low-Fidelity Exploration",
+        "text": "The wireframing phase focused on establishing the core layout and interaction patterns before committing to visual design elements."
+      },
+      {
+        "title": "Interactive Prototypes",
+        "text": "Using Figma, we created interactive prototypes to test key user flows before investing in high-fidelity designs."
+      },
+      {
+        "title": "Testing Methodology",
+        "text": "We conducted moderated usability tests with 12 participants representing our target demographics to identify areas for improvement."
+      }
+    ],
+    "features": [
+      {
+        "title": "Ticket Management",
+        "text": "View all parking tickets in one place with clear status indicators and important details."
+      },
+      {
+        "title": "Easy Contesting",
+        "text": "Step-by-step process to contest tickets with guided form filling and evidence upload."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Multiple payment options with encryption and confirmation receipts."
+      },
+      {
+        "title": "Notifications",
+        "text": "Real-time updates about ticket status, payment reminders, and contest outcomes."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "65%",
+        "label": "Time Reduction",
+        "detail": "In ticket handling process"
+      },
+      {
+        "value": "92%",
+        "label": "User Preference",
+        "detail": "Over current options"
+      },
+      {
+        "value": "4.5/5",
+        "label": "Satisfaction Score",
+        "detail": "Usability testing results"
+      }
+    ],
+    "learnings": [
+      "Reduced time to handle tickets by 65%",
+      "Increased contestation rate significantly",
+      "92% of testers preferred it over current options",
+      "Improved user satisfaction scores by 40%",
+      "Value of early and frequent user testing",
+      "Small UI changes impact completion rates",
+      "Importance of designing for emotional states",
+      "Balancing government requirements with UX"
+    ],
+    "gallery": [
+      {
+        "src": "/images/case-studies/dcticket-0.jpg",
+        "alt": "Wireframes"
+      },
+      {
+        "src": "/images/case-studies/dcticket-1.jpg",
+        "alt": "High-Fidelity Mockups"
+      },
+      {
+        "src": "/images/case-studies/dcticket-2.jpg",
+        "alt": "High-Fidelity Mockups"
+      }
+    ]
+  }
+}
