@@ -75,7 +75,9 @@ export default function CaseStudy({
             <dd>{project.type}</dd>
           </div>
         </dl>
-        <figure className={`case-cover ${project.color}`}>
+        <figure
+          className={`case-cover ${project.color} ${project.cover ? "case-cover-uploaded" : ""}`}
+        >
           <img
             src={publicAsset(`images/${project.image}`)}
             alt={`${project.name} — project design overview`}
@@ -217,11 +219,13 @@ export default function CaseStudy({
               ))}
             </div>
             <p className="case-metrics-note">
-              Figures are carried over from the original portfolio case study
-              {project.type.startsWith("Concept")
-                ? " and describe the concept’s reported testing outcomes, not live product performance"
-                : ""}
-              .
+              {"outcomeNote" in study
+                ? study.outcomeNote
+                : `Figures are carried over from the original portfolio case study${
+                    project.type.startsWith("Concept")
+                      ? " and describe the concept’s reported testing outcomes, not live product performance"
+                      : ""
+                  }.`}
             </p>
             <h3 className="case-reflection-title">Things I’m taking forward</h3>
             <ul className="case-learnings">

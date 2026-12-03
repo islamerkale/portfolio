@@ -3,13 +3,43 @@ import CaseStudy from "./CaseStudy";
 import { publicAsset } from "./publicAsset";
 
 const email = "islamerkale@gmail.com";
-const projects = [
+export type Project = {
+  name: string;
+  subtitle: string;
+  category: string;
+  tags: string[];
+  image: string;
+  color: string;
+  type: string;
+  page: string;
+  description: string;
+  tools: string;
+  url?: string;
+  cover?: boolean;
+};
+
+const projects: Project[] = [
+  {
+    name: "Moon Life Labs",
+    subtitle: "Turning complex research into a clear digital experience.",
+    category: "Web design",
+    tags: ["Web design", "UX/UI design", "Development"],
+    image: "covers/moonlifelabs-cover.jpg",
+    color: "blue",
+    type: "Research platform · E-commerce",
+    page: "moonlifelabs",
+    description:
+      "A dark, research-led digital platform for a peptide catalog, batch verification, educational content, wholesale enquiries, and a reconstitution calculator.",
+    tools: "UX/UI Design · Wireframing · Web Development",
+    url: "https://moonlifelabs.com/",
+    cover: true,
+  },
   {
     name: "Private Plates",
     subtitle: "A refined experience, from screen to table.",
     category: "Web design",
     tags: ["Web design", "Development"],
-    image: "private.jpg",
+    image: "covers/privateplates-cover.jpg",
     color: "sand",
     type: "Hospitality · Web experience",
     page: "privateplates",
@@ -17,13 +47,14 @@ const projects = [
       "A considered digital home for a private chef in Vancouver. An elegant, responsive website that brings the dining experience to life and makes discovering the chef’s services effortless.",
     tools: "UX/UI Design · HTML · CSS · JavaScript",
     url: "https://www.privateplates.ca",
+    cover: true,
   },
   {
     name: "Jumper Zhang",
     subtitle: "Bringing haute couture into the digital world.",
     category: "Web design",
     tags: ["Web design", "UX/UI design"],
-    image: "jumper-mockup.jpg",
+    image: "covers/jumperzhang-cover.jpg",
     color: "peach",
     type: "Fashion · E-commerce",
     page: "jumperzhang",
@@ -31,13 +62,14 @@ const projects = [
       "An e-commerce experience for a haute couture brand. A balance of expressive fashion imagery and intuitive navigation, designed to put the collections at the center of the experience.",
     tools: "UX/UI Design · WordPress · E-commerce",
     url: "https://www.jumperzhang.ca",
+    cover: true,
   },
   {
     name: "In Plus One",
     subtitle: "Helping restaurants work a little smarter.",
     category: "UX/UI design",
     tags: ["UX/UI design", "Development"],
-    image: "inplus.jpg",
+    image: "covers/inplus-cover.jpg",
     color: "blue",
     type: "Restaurant technology · SaaS",
     page: "inplus",
@@ -45,32 +77,50 @@ const projects = [
       "A B2B SaaS project built around the needs of restaurants. Connecting user-centered interface design with front-end and back-end development to create a practical digital experience.",
     tools: "UX/UI Design · PHP · SQL · HTML/CSS/JS",
     url: "https://www.inplusone.com",
+    cover: true,
   },
   {
     name: "Livolab",
     subtitle: "A fresh perspective on health and movement.",
     category: "Web design",
     tags: ["Web design", "Development"],
-    image: "livo.jpg",
+    image: "covers/livolab-cover.jpg",
     color: "olive",
     type: "Health & wellness · Landing page",
     page: "livolab",
     description:
       "A bold, visually led landing page for a health and wellness brand. Designed and developed with a focus on responsive layouts, clear content, and a distinctive visual presence.",
     tools: "Web Design · HTML · CSS · JavaScript",
+    cover: true,
   },
   {
     name: "Hans’ Garden",
     subtitle: "Good food deserves a great digital home.",
     category: "Web design",
     tags: ["Web design"],
-    image: "hans.jpg",
+    image: "covers/hansgarden-cover.jpg",
     color: "sand",
     type: "Food · E-commerce",
     page: "hansgarden",
     description:
       "An inviting e-commerce experience for a food brand, combining warm visuals with clear product discovery and a responsive WordPress storefront.",
     tools: "Web Design · WordPress · E-commerce",
+    cover: true,
+  },
+  {
+    name: "VR Funtastic World",
+    subtitle: "A playful gateway into immersive adventures.",
+    category: "Web design",
+    tags: ["Web design", "UX/UI design", "Development"],
+    image: "covers/vrfuntastic-cover.jpg",
+    color: "blue",
+    type: "Entertainment · Booking website",
+    page: "vrfuntastic",
+    description:
+      "A high-energy entertainment website designed to help visitors discover virtual reality experiences, understand each adventure, and move quickly toward booking.",
+    tools: "UX/UI Design · Responsive Web Design · Development",
+    url: "https://vrfuntasticworld.com/",
+    cover: true,
   },
   {
     name: "OAK",
@@ -99,7 +149,6 @@ const projects = [
     tools: "UX/UI Design · Figma · Mobile app",
   },
 ];
-export type Project = (typeof projects)[number];
 
 function Arrow({ diagonal = false, className = "" }: { diagonal?: boolean; className?: string }) {
   return (
@@ -273,7 +322,7 @@ export default function App() {
         </a>
         <nav className={menuOpen ? "navigation open" : "navigation"} aria-label="Main navigation">
           <a href="#work" onClick={() => setMenuOpen(false)}>
-            Work <span>07</span>
+            Work <span>{String(projects.length).padStart(2, "0")}</span>
           </a>
           <a href="#about" onClick={() => setMenuOpen(false)}>
             About
@@ -365,7 +414,7 @@ export default function App() {
           <section className="work-section wrap" id="work">
             <div className="section-kicker">
               <span className="tiny-square" /> SELECTED WORK{" "}
-              <span className="section-index">(01—07)</span>
+              <span className="section-index">(01—{String(projects.length).padStart(2, "0")})</span>
             </div>
             <div className="section-heading">
               <h2>
@@ -392,7 +441,7 @@ export default function App() {
                     aria-pressed={filter === item}
                   >
                     {item}
-                    {item === "All work" && <span>07</span>}
+                    {item === "All work" && <span>{String(projects.length).padStart(2, "0")}</span>}
                   </button>
                 ))}
               </div>
@@ -407,10 +456,15 @@ export default function App() {
                   key={project.name}
                   onClick={() => setSelected(project)}
                 >
-                  <div className={`project-visual ${project.color} project-${project.page}`}>
+                  <div
+                    className={`project-visual ${project.color} project-${project.page} ${project.cover ? "project-cover" : ""}`}
+                  >
                     <div className="project-topline">
                       <span>{project.type}</span>
-                      <span>{String(projects.indexOf(project) + 1).padStart(2, "0")} / 07</span>
+                      <span>
+                        {String(projects.indexOf(project) + 1).padStart(2, "0")} /{" "}
+                        {String(projects.length).padStart(2, "0")}
+                      </span>
                     </div>
                     <img
                       src={publicAsset(`images/${project.image}`)}

@@ -1,4 +1,99 @@
 {
+  "moonlifelabs": {
+    "overview": "Moon Life Labs is a research-focused digital commerce platform that brings a peptide catalog, batch verification, educational content, wholesale enquiries, and a reconstitution calculator into one coherent experience. The design translates a technically dense subject into a clear, premium, and trustworthy interface.",
+    "role": "UX/UI Designer & Web Developer",
+    "timeline": "2026",
+    "tools": "Paper wireframes, Figma, Web Development",
+    "challenges": [
+      {
+        "title": "Making technical content approachable",
+        "problem": "The platform needed to explain research products, verification standards, and technical tools without overwhelming researchers and buyers with dense information.",
+        "solutionTitle": "A clear research-first hierarchy",
+        "solution": "I organized the experience around catalog discovery, transparent verification, concise product details, and repeated research-use context. Strong type scale and restrained visual cues help users scan complex content."
+      },
+      {
+        "title": "Supporting several user journeys",
+        "problem": "Researchers, individual buyers, clinics, and resellers arrive with different goals—from browsing a product to calculating reconstitution or requesting wholesale pricing.",
+        "solutionTitle": "Dedicated paths with a shared system",
+        "solution": "I created focused routes for Shop, Calculator, Wholesale, About, Blog, and Contact while keeping navigation, typography, controls, and calls to action consistent across the experience."
+      }
+    ],
+    "process": [
+      {
+        "title": "Content and journey mapping",
+        "text": "I mapped the key audiences and organized the product catalog, research information, calculator, wholesale path, and support content into a simple information architecture."
+      },
+      {
+        "title": "Paper wireframes",
+        "text": "I began on paper, rapidly exploring page hierarchy, navigation, product grids, and content blocks. These low-cost sketches made it easier to compare structures before committing to visual detail."
+      },
+      {
+        "title": "Interface system",
+        "text": "The selected structure evolved into a high-contrast visual system: dark research-led brand moments, precise typography, clear white commerce surfaces, and reusable cards, forms, and data components."
+      },
+      {
+        "title": "Responsive build and refinement",
+        "text": "I translated the system into a responsive website and refined the catalog, calculator, wholesale tiers, multilingual navigation, and mobile behavior as one connected product."
+      }
+    ],
+    "features": [
+      {
+        "title": "Verified product catalog",
+        "text": "Catalog cards surface product format, research-use context, verification status, and batch-specific certificate information in a consistent shopping flow."
+      },
+      {
+        "title": "Reconstitution calculator",
+        "text": "A dedicated calculator helps researchers determine concentration and reference values from peptide mass, water volume, and desired amount inputs."
+      },
+      {
+        "title": "Wholesale pathways",
+        "text": "Tiered wholesale information and a focused enquiry flow support clinics, resellers, and institutional supply without complicating the main catalog."
+      },
+      {
+        "title": "Multilingual experience",
+        "text": "The interface supports English, French, Spanish, and Thai, with shared navigation and content patterns across the experience."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "15",
+        "label": "Connected pages",
+        "detail": "Across commerce, research, and support"
+      },
+      {
+        "value": "4",
+        "label": "Languages",
+        "detail": "English, French, Spanish, and Thai"
+      },
+      {
+        "value": "3",
+        "label": "Core pathways",
+        "detail": "Catalog, calculator, and wholesale"
+      }
+    ],
+    "outcomeNote": "Scope details are based on the live Moon Life Labs website reviewed for this case study; no unverified conversion or performance claims are presented.",
+    "learnings": [
+      "Start with the information model when the subject is technically complex",
+      "Paper wireframes make structural decisions faster and more honest",
+      "Trust is built through visible evidence, not decorative claims",
+      "Specialist tools should feel like part of the product—not a separate utility",
+      "Multilingual layouts need flexible components from the beginning"
+    ],
+    "gallery": [
+      {
+        "src": "images/covers/moon-wireframe-1.jpg",
+        "alt": "Early Moon Life Labs paper wireframe notes"
+      },
+      {
+        "src": "images/covers/moon-wireframe-2.jpg",
+        "alt": "Paper layout exploration for the Moon Life Labs interface"
+      },
+      {
+        "src": "images/covers/moon-wireframe-3.jpg",
+        "alt": "Moon Life Labs page structure sketched on paper"
+      }
+    ]
+  },
   "privateplates": {
     "overview": "Private Plates Vancouver, a premium private chef service, needed a digital platform to showcase their services for busy families and special events. The goal was to create an elegant website that reflects their culinary expertise while making it easy for customers to book services.",
     "role": "Lead UX/UI Designer & Web Developer",
@@ -473,6 +568,92 @@
       {
         "src": "/images/case-studies/hansgarden-2.jpg",
         "alt": "Design Mockups - Mobile"
+      }
+    ]
+  },
+  "vrfuntastic": {
+    "overview": "VR Funtastic World is an entertainment website that presents a broad library of virtual reality adventures in a high-energy, easy-to-browse experience. The interface connects discovery, experience detail, booking, gift cards, and visitor information in one responsive system.",
+    "role": "UX/UI Designer & Web Developer",
+    "timeline": "Responsive website project",
+    "tools": "UX/UI Design, Responsive Web Development",
+    "challenges": [
+      {
+        "title": "Making a large game library easy to explore",
+        "problem": "Different ages and interests need a quick way to understand the available adventures without reading long descriptions or moving through a complicated menu.",
+        "solutionTitle": "Visual, category-led discovery",
+        "solution": "I used image-led cards, concise genre labels, and a consistent grid to make the library scannable and help visitors compare experiences quickly."
+      },
+      {
+        "title": "Keeping excitement connected to action",
+        "problem": "A visually energetic entertainment site still needs to make practical actions—booking, gift cards, FAQs, and contact—easy to find.",
+        "solutionTitle": "Persistent conversion pathways",
+        "solution": "Clear booking and gift-card calls to action appear alongside the discovery experience, supported by focused detail pages and practical visitor information."
+      }
+    ],
+    "process": [
+      {
+        "title": "Experience inventory",
+        "text": "I organized the available games and attraction information into a browsable structure with clear categories and detail pages."
+      },
+      {
+        "title": "Visual direction",
+        "text": "A deep-space palette, bright blue accents, and large imagery establish an immersive entertainment tone while preserving readable content hierarchy."
+      },
+      {
+        "title": "Responsive components",
+        "text": "Reusable adventure cards, navigation patterns, call-to-action blocks, and FAQ sections create continuity across desktop and mobile layouts."
+      },
+      {
+        "title": "Booking-focused refinement",
+        "text": "The final flow keeps Book Today and Gift Card actions visible without interrupting exploration of the experience library."
+      }
+    ],
+    "features": [
+      {
+        "title": "Adventure library",
+        "text": "A visual card system helps visitors browse the available VR experiences and understand genre, intensity, and theme."
+      },
+      {
+        "title": "Experience details",
+        "text": "Dedicated views combine imagery and concise descriptions so visitors can decide whether an adventure fits their group."
+      },
+      {
+        "title": "Booking pathway",
+        "text": "Prominent booking calls to action connect browsing with the next practical step."
+      },
+      {
+        "title": "Gift cards and FAQs",
+        "text": "Supporting content answers common questions and provides an alternate purchase path for gifting."
+      }
+    ],
+    "outcomes": [
+      {
+        "value": "01",
+        "label": "Unified game library",
+        "detail": "Consistent discovery across experiences"
+      },
+      {
+        "value": "02",
+        "label": "Clear action paths",
+        "detail": "Booking and gift cards"
+      },
+      {
+        "value": "03",
+        "label": "Responsive layouts",
+        "detail": "Designed across screen sizes"
+      }
+    ],
+    "outcomeNote": "This case study describes the design scope visible in the supplied project cover. The live domain was unavailable during review, so no live-site performance claims are included.",
+    "learnings": [
+      "Bold entertainment visuals still need a disciplined content grid",
+      "Category labels reduce the effort of comparing unfamiliar experiences",
+      "Primary actions should stay visible throughout discovery",
+      "Responsive card systems are essential for media-rich catalogs"
+    ],
+    "gallery": [
+      {
+        "src": "images/covers/vrfuntastic-cover.jpg",
+        "alt": "VR Funtastic World responsive website showcase"
       }
     ]
   },
