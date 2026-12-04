@@ -16,6 +16,7 @@ export type Project = {
   tools: string;
   url?: string;
   cover?: boolean;
+  sectors: string[];
 };
 
 const projects: Project[] = [
@@ -28,6 +29,7 @@ const projects: Project[] = [
     color: "blue",
     type: "Research platform · E-commerce",
     page: "moonlifelabs",
+    sectors: ["E-commerce", "Health & wellness"],
     description:
       "A dark, research-led digital platform for a peptide catalog, batch verification, educational content, wholesale enquiries, and a reconstitution calculator.",
     tools: "UX/UI Design · Wireframing · Web Development",
@@ -43,6 +45,7 @@ const projects: Project[] = [
     color: "sand",
     type: "Hospitality · Web experience",
     page: "privateplates",
+    sectors: ["Hospitality"],
     description:
       "A considered digital home for a private chef in Vancouver. An elegant, responsive website that brings the dining experience to life and makes discovering the chef’s services effortless.",
     tools: "UX/UI Design · HTML · CSS · JavaScript",
@@ -58,6 +61,7 @@ const projects: Project[] = [
     color: "peach",
     type: "Fashion · E-commerce",
     page: "jumperzhang",
+    sectors: ["E-commerce", "Fashion"],
     description:
       "An e-commerce experience for a haute couture brand. A balance of expressive fashion imagery and intuitive navigation, designed to put the collections at the center of the experience.",
     tools: "UX/UI Design · WordPress · E-commerce",
@@ -73,6 +77,7 @@ const projects: Project[] = [
     color: "blue",
     type: "Restaurant technology · SaaS",
     page: "inplus",
+    sectors: ["SaaS"],
     description:
       "A B2B SaaS project built around the needs of restaurants. Connecting user-centered interface design with front-end and back-end development to create a practical digital experience.",
     tools: "UX/UI Design · PHP · SQL · HTML/CSS/JS",
@@ -88,6 +93,7 @@ const projects: Project[] = [
     color: "olive",
     type: "Health & wellness · Landing page",
     page: "livolab",
+    sectors: ["Health & wellness"],
     description:
       "A bold, visually led landing page for a health and wellness brand. Designed and developed with a focus on responsive layouts, clear content, and a distinctive visual presence.",
     tools: "Web Design · HTML · CSS · JavaScript",
@@ -102,6 +108,7 @@ const projects: Project[] = [
     color: "sand",
     type: "Food · E-commerce",
     page: "hansgarden",
+    sectors: ["E-commerce"],
     description:
       "An inviting e-commerce experience for a food brand, combining warm visuals with clear product discovery and a responsive WordPress storefront.",
     tools: "Web Design · WordPress · E-commerce",
@@ -116,6 +123,7 @@ const projects: Project[] = [
     color: "blue",
     type: "Entertainment · Booking website",
     page: "vrfuntastic",
+    sectors: ["Entertainment"],
     description:
       "A high-energy entertainment website designed to help visitors discover virtual reality experiences, understand each adventure, and move quickly toward booking.",
     tools: "UX/UI Design · Responsive Web Design · Development",
@@ -131,6 +139,7 @@ const projects: Project[] = [
     color: "olive",
     type: "Concept · E-commerce",
     page: "oak",
+    sectors: ["E-commerce", "Concept"],
     description:
       "A self-initiated e-commerce design exploration for an outdoor brand, focused on visual identity, product discovery, and a cohesive shopping experience.",
     tools: "UX/UI Design · Figma · Concept project",
@@ -144,6 +153,7 @@ const projects: Project[] = [
     color: "blue",
     type: "Concept · Government services",
     page: "dcticket",
+    sectors: ["Mobile app", "Concept"],
     description:
       "A mobile app concept that brings finding, contesting, and paying Washington DC parking tickets into one clear, guided experience.",
     tools: "UX/UI Design · Figma · Mobile app",
@@ -258,13 +268,18 @@ function Sculpture() {
 export default function App() {
   const [routeHash, setRouteHash] = useState(() => window.location.hash);
   const [filter, setFilter] = useState("All work");
+  const [sector, setSector] = useState("All sectors");
   const [showAll, setShowAll] = useState(false);
   const [selected, setSelected] = useState<Project | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [aboutTab, setAboutTab] = useState("Experience");
   const [copied, setCopied] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const filtered = projects.filter((p) => filter === "All work" || p.tags.includes(filter));
+  const filtered = projects.filter(
+    (p) =>
+      (filter === "All work" || p.tags.includes(filter)) &&
+      (sector === "All sectors" || p.sectors.includes(sector)),
+  );
   const visible = showAll ? filtered : filtered.slice(0, 4);
   const activeProject = projects.find((project) => routeHash === `#/work/${project.page}`);
   const nextProject = activeProject
@@ -429,21 +444,56 @@ export default function App() {
               </p>
             </div>
             <div className="filter-bar">
-              <div className="filter-list" aria-label="Filter projects">
-                {["All work", "Web design", "UX/UI design", "Development"].map((item) => (
-                  <button
-                    key={item}
-                    className={`filter ${filter === item ? "active" : ""}`}
-                    onClick={() => {
-                      setFilter(item);
-                      setShowAll(false);
-                    }}
-                    aria-pressed={filter === item}
-                  >
-                    {item}
-                    {item === "All work" && <span>{String(projects.length).padStart(2, "0")}</span>}
-                  </button>
-                ))}
+              <div className="filter-stack">
+                <div className="filter-row">
+                  <span className="filter-label">Discipline</span>
+                  <div className="filter-list" aria-label="Filter projects by discipline">
+                    {["All work", "Web design", "UX/UI design", "Development"].map((item) => (
+                      <button
+                        key={item}
+                        className={`filter ${filter === item ? "active" : ""}`}
+                        onClick={() => {
+                          setFilter(item);
+                          setShowAll(false);
+                        }}
+                        aria-pressed={filter === item}
+                      >
+                        {item}
+                        {item === "All work" && (
+                          <span>{String(projects.length).padStart(2, "0")}</span>
+                        )}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="filter-row">
+                  <span className="filter-label">Sector</span>
+                  <div className="filter-list" aria-label="Filter projects by sector">
+                    {[
+                      "All sectors",
+                      "E-commerce",
+                      "SaaS",
+                      "Mobile app",
+                      "Hospitality",
+                      "Fashion",
+                      "Health & wellness",
+                      "Entertainment",
+                      "Concept",
+                    ].map((item) => (
+                      <button
+                        key={item}
+                        className={`filter ${sector === item ? "active" : ""}`}
+                        onClick={() => {
+                          setSector(item);
+                          setShowAll(false);
+                        }}
+                        aria-pressed={sector === item}
+                      >
+                        {item}
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
               <span className="project-count">
                 {String(filtered.length).padStart(2, "0")} projects / a little bit of everything
