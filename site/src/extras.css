@@ -1053,3 +1053,7 @@
     font-size: 0.58rem;
   }
 }
+
+.ex-figure{margin:48px 0 0}
+.ex-figure img{width:100%;height:auto;border-radius:8px;display:block}
+.ex-figure figcaption{margin-top:12px;font-size:12px;color:#75776b}
