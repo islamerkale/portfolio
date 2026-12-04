@@ -1,3 +1,4 @@
+import { publicAsset } from "../publicAsset";
 const nav = [
   "Home",
   "How it works",
@@ -158,6 +159,10 @@ export default function PrivatePlatesExtras() {
           </div>
         </div>
       </div>
+      <figure className="ex-figure">
+        <img src={publicAsset("images/private.jpg")} alt="Private Plates website design" loading="lazy" />
+        <figcaption>The finished experience, from the home page to the quote request.</figcaption>
+      </figure>
     </section>
   );
 }
