@@ -1,3 +1,4 @@
+import { publicAsset } from "../publicAsset";
 const nav = ["Home", "About", "Collections", "Shop", "Contact"];
 
 const homeChildren = [
@@ -106,6 +107,10 @@ export default function JumperZhangExtras() {
           <span>Single admin entry point</span>
         </div>
       </div>
+      <figure className="ex-figure">
+        <img src={publicAsset("images/jumper-mockup.jpg")} alt="Jumper Zhang website mockup" loading="lazy" />
+        <figcaption>The collections in context, across devices.</figcaption>
+      </figure>
     </section>
   );
 }
