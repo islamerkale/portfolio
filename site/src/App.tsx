@@ -377,9 +377,9 @@ export default function App() {
                 experiences<span className="accent">.</span>
               </h1>
               <p>
-                I’m Islam, a UX/UI designer & creative problem-solver.
-                <br className="desktop-break" /> I turn complex challenges into simple, human
-                <br className="desktop-break" /> digital experiences.
+                I’m Islam, a UX/UI designer, SaaS product builder & former
+                <br className="desktop-break" /> production engineer. I turn complex operations into
+                <br className="desktop-break" /> simple, human digital experiences.
               </p>
               <div className="hero-actions">
                 <a className="button button-dark" href="#work">
@@ -403,7 +403,7 @@ export default function App() {
                     <circle cx="8" cy="7" r="2" />
                   </svg>
                 </span>{" "}
-                Based in Vancouver, Canada <span className="footnote-line" /> Designing beyond
+                Based in Türkiye <span className="footnote-line" /> Working with teams in Canada & beyond · Designing beyond
                 borders
               </div>
             </div>
@@ -571,22 +571,23 @@ export default function App() {
                   <span className="serif accent">logic & imagination.</span>
                 </h2>
                 <p>
-                  I’m Islam, a Vancouver-based UX/UI designer with an engineering mindset and a soft
-                  spot for thoughtful details.
+                  I’m Islam, a UX/UI designer and product builder with a Textile Engineering degree and a
+                  soft spot for thoughtful details.
                 </p>
                 <p>
-                  From production engineering to digital experiences, I’ve always been drawn to
-                  understanding how things work—and making them work better. Through Big Spark
-                  Media, I help brands turn their ideas into intuitive, purposeful experiences.
+                  I started on the factory floor in Türkiye, coordinating shifts of 100+ people and leading
+                  30+ Lean and Kaizen improvements. In Canada I moved into digital operations: UX/UI,
+                  websites and SEO across six projects at Big Spark Media, and now I’m building IN PLUS ONE,
+                  a cloud-based SaaS platform for restaurant chains.
                 </p>
                 <div className="about-tabs" role="tablist" aria-label="Background">
-                  {["Experience", "My toolkit"].map((tab) => (
+                  {["Experience", "Education", "My toolkit"].map((tab) => (
                     <button
                       key={tab}
                       role="tab"
                       aria-selected={aboutTab === tab}
                       aria-controls="about-panel"
-                      id={`tab-${tab === "Experience" ? "experience" : "toolkit"}`}
+                      id={`tab-${tab.split(" ").pop().toLowerCase()}`}
                       onClick={() => setAboutTab(tab)}
                       className={aboutTab === tab ? "active" : ""}
                     >
@@ -597,43 +598,66 @@ export default function App() {
                 <div
                   id="about-panel"
                   role="tabpanel"
-                  aria-labelledby={`tab-${aboutTab === "Experience" ? "experience" : "toolkit"}`}
+                  aria-labelledby={`tab-${aboutTab.split(" ").pop().toLowerCase()}`}
                   className="about-panel"
                 >
                   {aboutTab === "Experience" ? (
                     <>
                       <div>
                         <span>
-                          UX/UI Designer & Founder<small>Big Spark Media · Canada</small>
+                          Founder & Product Operations<small>IN PLUS ONE · Canada / International</small>
                         </span>
                         <span>2024—Now</span>
                       </div>
                       <div>
                         <span>
-                          IT & Website Design Coordinator
-                          <small>Vancouver Fashion Week · Canada</small>
+                          Digital Operations<small>Big Spark Media · Canada</small>
+                        </span>
+                        <span>2024—2026</span>
+                      </div>
+                      <div>
+                        <span>
+                          IT & Designer Website Coordinator<small>Vancouver Fashion Week · Canada</small>
                         </span>
                         <span>2024</span>
                       </div>
                       <div>
                         <span>
-                          Product Engineer<small>Yesim Group · Turkey</small>
+                          Production Engineer<small>Yeşim Textile · Bursa, Türkiye</small>
                         </span>
                         <span>2019—2021</span>
                       </div>
                     </>
+                  ) : aboutTab === "Education" ? (
+                    <>
+                      <div>
+                        <span>
+                          Textile Engineering (B.Sc.)<small>Süleyman Demirel University</small>
+                        </span>
+                        <span>2012—2017</span>
+                      </div>
+                      <div>
+                        <span>
+                          Business Communication<small>Greystone College · Canada</small>
+                        </span>
+                        <span>2021—2022</span>
+                      </div>
+                      <div>
+                        <span>
+                          English Language Studies<small>ILSC Language Schools · Canada</small>
+                        </span>
+                        <span>2021—2022</span>
+                      </div>
+                      <div>
+                        <span>
+                          Certifications<small>Lean Six Sigma · ISO 9001:2015 · Google UX Design · Google SEO</small>
+                        </span>
+                        <span>2024—2026</span>
+                      </div>
+                    </>
                   ) : (
                     <div className="toolkit">
-                      {[
-                        "Figma",
-                        "Framer",
-                        "WordPress",
-                        "HTML / CSS / JS",
-                        "PHP / SQL",
-                        "UX Research",
-                        "Prototyping",
-                        "Design Systems",
-                      ].map((tool) => (
+                      {["Figma","Adobe Creative Tools","HTML / CSS / JS","Supabase & Vercel","AI-assisted development","SQL & Oracle","MS Excel","ERP / CRM systems","UX Research","SEO","Lean & Kaizen","Project coordination"].map((tool) => (
                         <span key={tool}>{tool}</span>
                       ))}
                     </div>
