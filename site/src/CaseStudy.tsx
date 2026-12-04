@@ -2,6 +2,7 @@ import studies from "./case-studies.json";
 import type { Project } from "./App";
 import "./case-study.css";
 import { publicAsset } from "./publicAsset";
+import CaseStudyExtras from "./extras/CaseStudyExtras";
 
 function Arrow({ back = false }: { back?: boolean }) {
   return (
@@ -168,6 +169,7 @@ export default function CaseStudy({
               ))}
             </div>
           </section>
+          <CaseStudyExtras project={project} />
           <section className="case-section" id="case-section-3">
             <div className="section-kicker">
               <span className="tiny-square" /> 04 / THE DESIGN
