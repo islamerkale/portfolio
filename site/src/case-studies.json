@@ -382,58 +382,68 @@
     ]
   },
   "livolab": {
-    "overview": "LivoLab is a premium online Pilates platform created for certified instructor Hacer Zorlu. The goal was to create an elegant website that showcases her expertise while making it easy for students to find the perfect Pilates package for their needs.",
-    "role": "Lead UX/UI Designer & Web Developer",
+    "overview": "Livolab is the online Pilates practice of certified instructor Hacer Zorlu: one page, in Turkish, selling three membership levels to an audience that arrives from Instagram on a phone. The work turned a list of packages into a decision system. A five-step test qualifies the body, routes the risky cases to one-to-one training, and leaves the visitor with one plan and one commitment length to choose.",
+    "role": "UX/UI Designer & Developer",
     "timeline": "4 Weeks",
-    "tools": "Figma, Adobe XD, HTML/CSS, JavaScript",
+    "tools": "Research, Figma, HTML / CSS / JavaScript",
     "challenges": [
       {
-        "title": "Service Tier Differentiation",
-        "problem": "LivoLab offers three distinct service tiers (Gold, Diamond, VIP) with different features, pricing, and target audiences. The challenge was to clearly differentiate these tiers while maintaining a cohesive brand identity.",
-        "solutionTitle": "Visual Package Cards",
-        "solution": "Created distinct visual cards for each service tier with clear feature lists, pricing, and highlighted benefits. Implemented a package quiz to guide users to the right service tier based on their needs and experience level."
+        "title": "Twelve prices, three plans, no receptionist",
+        "problem": "Gold, Diamond and VIP each carry four commitment lengths, a discount on the longer ones and VAT-included pricing. Comparing them meant scrolling back and forth, and nobody was there to answer the obvious question: which one is for me?",
+        "solutionTitle": "A five-step test that answers first",
+        "solution": "Five questions, one per screen, with a visible progress percentage. Experience, weekly frequency, spine health, training preference and goal end on a single recommended plan with the reason attached, so the visitor arrives at the price list already decided."
       },
       {
-        "title": "Building Instructor Credibility",
-        "problem": "As an online platform, establishing trust and credibility for the instructor was crucial. Students needed to feel confident in Hacer's qualifications and teaching approach before committing to classes.",
-        "solutionTitle": "Comprehensive Instructor Profile",
-        "solution": "Developed an extensive \"About Me\" section showcasing Hacer's background, certifications, teaching philosophy, and specialization areas. Included a visual timeline of her training and certifications to build credibility."
+        "title": "Safety was written as a bullet point",
+        "problem": "The line that matters most, that a spine condition makes the group plan the wrong choice, sat inside a checklist. The visitor most at risk of buying the wrong membership was the least likely to read it.",
+        "solutionTitle": "Routing instead of warning",
+        "solution": "The spine question is a branch, not a note. A yes never lands on the group plan: it routes to the one-to-one plans, where the repertoire is built around the condition and reviewed monthly. The design decision protects the student and the instructor at the same time."
+      },
+      {
+        "title": "A solo instructor has to earn trust alone",
+        "problem": "There is no studio, no reception desk and no review platform. Everything a prospective student needs in order to believe the method had to be built into the page: credentials, the person, the philosophy, and proof from people already training.",
+        "solutionTitle": "Proof placed in the order doubt appears",
+        "solution": "Student numbers and rating sit in the hero, ten certificates and four expertise areas sit right under the packages, and four verified testimonials sit after the philosophy. Each block answers the question the previous one creates."
       }
     ],
     "process": [
       {
-        "title": "Research & Discovery",
-        "text": "Conducted user interviews with potential Pilates students in Turkey to understand their needs, concerns, and decision-making process when choosing online fitness programs. Analyzed competitor websites and pricing models."
+        "title": "Reading the real questions",
+        "text": "I started from the messages a solo instructor actually receives: is this safe for my back, can I do two days a week, what is the difference between Diamond and VIP. Those questions became the test."
       },
       {
-        "title": "Information Architecture",
-        "text": "Structured the website to prioritize service discovery with clear pathways to package selection. Key sections include Packages, About Me, Training, Pilates Information, and LIVO Philosophy. Created user flows for each service tier."
+        "title": "Ordering one long page",
+        "text": "The page had to carry a full sales conversation in one scroll: proof, packages, test, instructor, method, philosophy, testimonials, contact. I ordered the blocks so each one removes the objection the last one raises."
       },
       {
-        "title": "Wireframing & Prototyping",
-        "text": "Developed low-fidelity wireframes focusing on service tier differentiation and mobile optimization. Created interactive prototypes to test the package selection process and booking flow with potential users."
+        "title": "Writing the routing logic",
+        "text": "Every answer combination had to land on a plan that is safe and sellable, with the group plan protected by a minimum of five students and the one-to-one plans protected by the spine branch."
       },
       {
-        "title": "Visual Design & Testing",
-        "text": "Implemented a clean, wellness-focused visual design reflecting the premium nature of Pilates training. Used calming colors, elegant typography, and authentic imagery."
+        "title": "A calm visual system",
+        "text": "Warm cream surfaces, a single sage accent, generous type and quiet cards. Nothing on the page competes with the price, the test or the face of the instructor."
       }
     ],
     "features": [
       {
-        "title": "Service Tier Differentiation",
-        "text": "Clear visual distinction between Gold, Diamond, and VIP packages with tailored information, pricing, and CTAs for each target audience."
+        "title": "Five-step plan test",
+        "text": "One question per screen, a progress percentage, and a result card that names one plan and explains why it fits."
       },
       {
-        "title": "Instructor Credibility",
-        "text": "Comprehensive profile showcasing certifications, training timeline, specialization areas, and teaching philosophy to build trust."
+        "title": "Plan ladder",
+        "text": "Three plans with format, cadence, entry price and monthly price on one line each, plus the discount and the minimum group size stated where the decision is made."
       },
       {
-        "title": "Package Selection Quiz",
-        "text": "Interactive 5-step quiz that guides users to their ideal Pilates package based on experience, goals, and preferences."
+        "title": "Instructor credibility",
+        "text": "Ten certificates, four specialisms (mat Pilates, low back and neck, scoliosis, functional training) and a personal story, in the same voice as the rest of the page."
       },
       {
-        "title": "LIVO Philosophy Integration",
-        "text": "Clear presentation of the LIVO brand philosophy - Life, Vitality, Oneness - creating emotional connection with potential students."
+        "title": "LIVO philosophy",
+        "text": "Life, Vitality, Oneness: the brand idea written as three short passages, giving a solo practice a name and a point of view."
+      },
+      {
+        "title": "Social proof and handover",
+        "text": "Four verified student reviews, then one clear handover: WhatsApp for scheduling, email for a consultation, Instagram for the daily work."
       }
     ],
     "outcomes": [
@@ -454,14 +464,9 @@
       }
     ],
     "learnings": [
-      "Package cards increased clarity and conversions",
-      "Interactive quiz drove 65% completion rate",
-      "Instructor profile built significant trust",
-      "LIVO philosophy created emotional connection",
-      "Turkish students value instructor credibility highly",
-      "Clear pricing tiers reduce decision paralysis",
-      "Interactive elements increase engagement",
-      "Wellness imagery impacts emotional response"
+      "Routing a risky case is a design decision, not a disclaimer.",
+      "A test feels like a service when it ends on an answer, and like a form when it ends on a list.",
+      "One long page can hold a full sales conversation if the order of the blocks is treated as the argument."
     ],
     "gallery": [
       {
@@ -475,58 +480,68 @@
     ]
   },
   "hansgarden": {
-    "overview": "HANS' GARDEN is a premium olive oil brand based in the USA, offering high-quality, organic olive oils sourced from family-owned groves. The project involved creating a modern e-commerce website that reflects the brand's premium quality while providing an intuitive shopping experience.",
-    "role": "UX/UI Designer, Web Developer",
+    "overview": "Hans' Garden is a family olive-oil producer selling from groves in Türkiye to tables in Oregon. The storefront has to do two jobs at once: convince a gift buyer that a $30 bottle is worth it, and give a restaurant a way in that does not pass through a checkout. Built on Wix so the family can run it after every harvest.",
+    "role": "UX/UI Designer & Wix Developer",
     "timeline": "1 Month",
-    "tools": "Figma, Google Analytics, Wix",
+    "tools": "Content strategy, Figma, Wix, E-commerce",
     "challenges": [
       {
-        "title": "Premium Digital Experience",
-        "problem": "Creating a digital experience that conveys the premium quality of HANS' GARDEN olive oils was challenging. The website needed to reflect the brand's elegance and quality while remaining user-friendly and accessible.",
-        "solutionTitle": "Sophisticated Visual Design",
-        "solution": "Implemented a sophisticated color palette inspired by olive groves, elegant typography, and high-quality product photography. Created visual hierarchy that emphasizes product quality while maintaining usability."
+        "title": "A $30 bottle against $10 commodity oil",
+        "problem": "Price is the first thing a first-time buyer checks and the last thing the page can defend. Provenance, harvest year and cold press had to arrive before the number did.",
+        "solutionTitle": "Provenance before price",
+        "solution": "The home page opens on the story and the season: from Türkiye to Oregon, family and locally owned, 2025 early harvest, 100% cold pressed. By the time a price appears, the bottle already has a reason to cost what it costs."
       },
       {
-        "title": "Subscription Implementation",
-        "problem": "Implementing a flexible subscription model that encourages repeat purchases while providing customers with customization options. The challenge was balancing simplicity with flexibility.",
-        "solutionTitle": "Flexible Subscription System",
-        "solution": "Developed an intuitive subscription system with clear options for frequency, product selection, and customization. Implemented visual indicators of savings and benefits to encourage sign-ups."
+        "title": "Two buyers, one storefront",
+        "problem": "A gift buyer wants a beautiful bottle by Friday. A restaurant wants case pricing and a lead time. Sending both through the same funnel makes the trade buyer feel like a retail customer, and the retail buyer feel like a wholesaler.",
+        "solutionTitle": "Two doors from the same home page",
+        "solution": "Retail runs home, shop, product, cart. Wholesale gets its own page and its own inquiry form, with volume and follow-up in one place, so neither audience has to read the other's language."
+      },
+      {
+        "title": "A five-product catalog has to build a basket",
+        "problem": "Free shipping starts at $100, which a single $30 bottle never reaches. The dipping blends exist to close that gap, but only if they are one tap away from the bottle being read.",
+        "solutionTitle": "Blends as the bridge",
+        "solution": "Three $8 dipping blends sit beside the two bottle sizes on the same shelf, with prices visible in the grid. Two blends and a bottle clear the threshold, so the shipping promise becomes a reason to add rather than a reason to leave."
       }
     ],
     "process": [
       {
-        "title": "Research & Discovery",
-        "text": "Conducted market research on premium food and beverage e-commerce sites. Analyzed competitor strategies and identified opportunities for differentiation. Interviewed potential customers to understand shopping behaviors and expectations for premium food products."
+        "title": "Auditing what the family already had",
+        "text": "The grove, the harvest and the press were the strongest assets and the least visible. I pulled them out of the about page and into the first screen."
       },
       {
-        "title": "Information Architecture",
-        "text": "Structured the platform to balance product discovery with brand storytelling. Key sections include Products, Our Story, Production Process, Recipes, and Subscription options. Focused on creating intuitive navigation that guides users from discovery to purchase."
+        "title": "Two doors in the architecture",
+        "text": "Six pages, each with one job: home to convince, shop to compare, product to justify, wholesale to qualify, blog to earn search, about to introduce the family."
       },
       {
-        "title": "Wireframing & Prototyping",
-        "text": "Developed low-fidelity wireframes focusing on clean, elegant layouts that showcase products while maintaining easy navigation. Progressed to high-fidelity prototypes with brand visual elements, focusing on creating a premium aesthetic."
+        "title": "Product page as an argument",
+        "text": "Origin, harvest, method, format, use and care in one spec block, with the two sizes and the blends reachable without leaving the page."
       },
       {
-        "title": "Visual Design & Testing",
-        "text": "Implemented sophisticated visual design reflecting HANS' GARDEN's brand identity with elegant typography, strategic color usage, and high-quality imagery. Conducted multiple rounds of user testing to refine the shopping experience."
+        "title": "A Wix build the family can run",
+        "text": "Every section is a block the family edits after a harvest. No custom layout that needs a developer for a price change or a new blend."
       }
     ],
     "features": [
       {
-        "title": "Premium Product Showcase",
-        "text": "Elegant product pages with zoom functionality, detailed descriptions, and pairing suggestions to enhance the shopping experience and convey product quality."
+        "title": "Provenance-led home",
+        "text": "Harvest year, press method, family ownership and origin presented as badges and story, not as a footer note."
       },
       {
-        "title": "Mobile-First Design",
-        "text": "Fully responsive design optimized for all devices, with special attention to mobile shopping experience and checkout process."
+        "title": "Five-product shelf",
+        "text": "Three dipping blends at $8 and two extra virgin sizes at $10 and $30, with prices visible in the grid."
       },
       {
-        "title": "Brand Story Integration",
-        "text": "Dedicated sections to tell the brand's story, production process, and family heritage behind the products, creating emotional connection with customers."
+        "title": "Wholesale door",
+        "text": "A separate inquiry page for restaurants and retailers, with volume and contact captured in one form."
       },
       {
-        "title": "Flexible Subscription Model",
-        "text": "Intuitive subscription system allowing customers to receive regular deliveries with customizable frequency and product selection options."
+        "title": "Blog that links back",
+        "text": "Pairing and wellness posts that earn search traffic and return the reader to the shelf with a product link."
+      },
+      {
+        "title": "Email capture",
+        "text": "A 10% first-order offer placed after the collection, where interest already exists."
       }
     ],
     "outcomes": [
@@ -547,14 +562,9 @@
       }
     ],
     "learnings": [
-      "Premium aesthetic drove 35% sales increase",
-      "Subscription model improved retention",
-      "Mobile optimization enhanced user experience",
-      "Streamlined checkout reduced abandonment",
-      "Premium food shoppers value transparency",
-      "Subscription flexibility increases sign-ups",
-      "Brand storytelling enhances product value",
-      "High-quality imagery is crucial for premium products"
+      "Premium price is defended by specificity: a harvest year beats an adjective.",
+      "A second audience does not need a second site, it needs a second door.",
+      "Shipping thresholds are merchandising decisions, not checkout settings."
     ],
     "gallery": [
       {
@@ -572,58 +582,74 @@
     ]
   },
   "vrfuntastic": {
-    "overview": "VR Funtastic World is an entertainment website that presents a broad library of virtual reality adventures in a high-energy, easy-to-browse experience. The interface connects discovery, experience detail, booking, gift cards, and visitor information in one responsive system.",
-    "role": "UX/UI Designer & Web Developer",
+    "overview": "VR Funtastic World runs two venues in Vancouver and sells a library of twenty VR experiences, a bumper-car ride card and gift cards. The site's real job is not to look futuristic. It is to let one person decide for a group of five, in under a minute, and arrive with a time slot instead of a question.",
+    "role": "UX/UI Designer & Developer",
     "timeline": "Responsive website project",
-    "tools": "UX/UI Design, Responsive Web Development",
+    "tools": "Content inventory, Figma, Responsive development",
     "challenges": [
       {
-        "title": "Making a large game library easy to explore",
-        "problem": "Different ages and interests need a quick way to understand the available adventures without reading long descriptions or moving through a complicated menu.",
-        "solutionTitle": "Visual, category-led discovery",
-        "solution": "I used image-led cards, concise genre labels, and a consistent grid to make the library scannable and help visitors compare experiences quickly."
+        "title": "Twenty experiences with names that explain nothing",
+        "problem": "Minecraft Roller Coaster sits next to Dread Eye and Yangzte River (CJ7). A parent choosing for a seven-year-old has no way to know which one is gentle and which one is horror.",
+        "solutionTitle": "Six categories, one promise per tile",
+        "solution": "The library is filtered into shooting, roller coasters, adventure, horror and thrill, and fantasy and cartoon. Every tile carries its category, so the safe choice for a child is a filter away instead of a guess."
       },
       {
-        "title": "Keeping excitement connected to action",
-        "problem": "A visually energetic entertainment site still needs to make practical actions—booking, gift cards, FAQs, and contact—easy to find.",
-        "solutionTitle": "Persistent conversion pathways",
-        "solution": "Clear booking and gift-card calls to action appear alongside the discovery experience, supported by focused detail pages and practical visitor information."
+        "title": "One person books for five",
+        "problem": "The booker is deciding for a group: who is playing, what time works for everyone, and whether the youngest can join. That decision had to fit in one screen.",
+        "solutionTitle": "Party size and slots in the form",
+        "solution": "Players from one to five plus, hourly slots from 10:00 to 18:00, and an experience type that lets a walk-in book without picking a game first."
+      },
+      {
+        "title": "Two venues, two sets of hours",
+        "problem": "Granville Island on the second floor of the Kids Market, and Guildford Town Centre with 12 to 9 on weekdays. Visitors were calling to ask which location had the game they wanted.",
+        "solutionTitle": "Locations as destinations",
+        "solution": "Each venue gets its own card with address, hours and a map link, so the choice of venue happens before the choice of time."
+      },
+      {
+        "title": "The booking form only understood today",
+        "problem": "Planning a Saturday birthday on Wednesday had no path: the form opened on today's date with today's slots, so the booking turned into an email.",
+        "solutionTitle": "An honest today-only flow",
+        "solution": "The flow was kept honest and fast for same-day walk-ins, with the limitation stated up front rather than discovered after filling seven fields, and the gift card as the path for future visits."
       }
     ],
     "process": [
       {
-        "title": "Experience inventory",
-        "text": "I organized the available games and attraction information into a browsable structure with clear categories and detail pages."
+        "title": "Inventory before interface",
+        "text": "I catalogued all twenty experiences, their motion intensity and their audience, then grouped them into six categories a parent or a group organiser would actually use."
       },
       {
-        "title": "Visual direction",
-        "text": "A deep-space palette, bright blue accents, and large imagery establish an immersive entertainment tone while preserving readable content hierarchy."
+        "title": "A visual direction that stays usable",
+        "text": "Dark surfaces and one neon accent give the arcade energy, but the type, the chips and the tiles stay quiet enough to scan twenty items without fatigue."
+      },
+      {
+        "title": "Booking as the primary path",
+        "text": "Book today sits in the hero and repeats at the end, and the form is reachable from any experience without losing the choice already made."
       },
       {
         "title": "Responsive components",
-        "text": "Reusable adventure cards, navigation patterns, call-to-action blocks, and FAQ sections create continuity across desktop and mobile layouts."
-      },
-      {
-        "title": "Booking-focused refinement",
-        "text": "The final flow keeps Book Today and Gift Card actions visible without interrupting exploration of the experience library."
+        "text": "The library grid, the venue cards and the form were built as one system that holds on a phone in a mall, which is where most bookings happen."
       }
     ],
     "features": [
       {
-        "title": "Adventure library",
-        "text": "A visual card system helps visitors browse the available VR experiences and understand genre, intensity, and theme."
+        "title": "Filtered adventure library",
+        "text": "Twenty experiences across six categories, each tile labelled with its type so suitability is visible before the detail page."
       },
       {
-        "title": "Experience details",
-        "text": "Dedicated views combine imagery and concise descriptions so visitors can decide whether an adventure fits their group."
+        "title": "Experience detail",
+        "text": "One game per page with its category, its motion character and a direct route to booking."
       },
       {
-        "title": "Booking pathway",
-        "text": "Prominent booking calls to action connect browsing with the next practical step."
+        "title": "Same-day booking",
+        "text": "Seven fields, party size, hourly slots and experience type, with a confirmation state that closes the loop."
       },
       {
-        "title": "Gift cards and FAQs",
-        "text": "Supporting content answers common questions and provides an alternate purchase path for gifting."
+        "title": "Ride card and gift cards",
+        "text": "A ten-ride bumper-car card, shareable and without an expiry date, paid through a Clover widget, plus gift cards for future visits."
+      },
+      {
+        "title": "Two venues with hours",
+        "text": "Kids Market on Granville Island and GOBO VR at Guildford Town Centre, each with its own hours and map link."
       }
     ],
     "outcomes": [
@@ -645,10 +671,9 @@
     ],
     "outcomeNote": "This case study describes the design scope visible in the supplied project cover. The live domain was unavailable during review, so no live-site performance claims are included.",
     "learnings": [
-      "Bold entertainment visuals still need a disciplined content grid",
-      "Category labels reduce the effort of comparing unfamiliar experiences",
-      "Primary actions should stay visible throughout discovery",
-      "Responsive card systems are essential for media-rich catalogs"
+      "A library needs categories before it needs photography.",
+      "For group purchases, the form is the product.",
+      "Stating a limitation up front costs less than letting people discover it late."
     ],
     "gallery": [
       {
@@ -658,58 +683,64 @@
     ]
   },
   "oak": {
-    "overview": "Oak is a premium camping equipment brand that needed a responsive e-commerce website to showcase their products and provide a seamless shopping experience across all devices. The project focused on creating an intuitive interface that caters to camping enthusiasts who value quality equipment and detailed product information.",
+    "overview": "Oak is a self-initiated concept for an outdoor equipment storefront, built around three buying behaviours rather than a moodboard. The work starts from the fact that a tent is bought on numbers: weight, packed size, season rating and capacity, read on a phone, often outdoors, with two tabs open.",
     "role": "UX/UI Designer",
     "timeline": "2 Months",
-    "tools": "Figma, Adobe Creative Suite",
+    "tools": "User research, Personas, Journey mapping, Figma prototyping",
     "challenges": [
       {
-        "title": "Mobile Experience",
-        "problem": "With 85% of traffic coming from mobile devices, the existing platform wasn't optimized for smaller screens. Complex navigation, slow loading times, and difficult checkout processes led to high bounce rates.",
-        "solutionTitle": "Oak Solution",
-        "solution": "Implemented a mobile-first responsive design with touch-friendly interfaces, optimized images, and streamlined checkout process. Created a progressive web app experience for faster loading."
+        "title": "Spec tables only make sense to people who already know",
+        "problem": "Packed size, hydrostatic head and trail weight decide the purchase, and every brand formats them differently. On a phone they turn into four horizontal scrolls.",
+        "solutionTitle": "Plain language first, numbers second",
+        "solution": "Each product opens with a one-line rating in ordinary words, followed by the three numbers that matter. The full technical grid stays available for the buyer who wants it."
       },
       {
-        "title": "Product Discovery",
-        "problem": "Users struggled to find specific camping gear due to poor categorization and filtering. Lack of detailed product information and comparisons made purchase decisions difficult.",
-        "solutionTitle": "Oak Solution",
-        "solution": "Developed intuitive category navigation with advanced filtering by activity, season, weight, and price. Added comprehensive product pages with 360° views, detailed specs, and customer reviews."
+        "title": "The purchase happens on a phone, often outdoors",
+        "problem": "Campers research on mobile, sometimes on a weak connection. Heavy galleries, hover-only states and small variant pickers cost the sale before the product is read.",
+        "solutionTitle": "A thumb-first product page",
+        "solution": "Large tap targets, a sticky buy bar with price and availability, and a compare action that works without leaving the page."
+      },
+      {
+        "title": "Durability is the real objection",
+        "problem": "At $300 the question is not whether the tent looks good, it is whether it lasts three seasons. Materials, stitching, warranty and repair policy decide the purchase.",
+        "solutionTitle": "Proof next to the price",
+        "solution": "Material callouts, field notes and the warranty and repair terms sit inside the buy box instead of the footer, so the objection is answered where it appears."
       }
     ],
     "process": [
       {
-        "title": "User Personas",
-        "text": "Developed detailed user personas representing camping enthusiasts who value quality equipment, detailed product information, and seamless shopping experiences across all devices."
+        "title": "Three personas, three vocabularies",
+        "text": "A weekend camper, a backpacker and a first-timer. Each has a different relationship to specs, and the page had to serve all three without a separate template."
       },
       {
-        "title": "User Journey Mapping",
-        "text": "Mapped the complete customer experience from discovery to purchase, highlighting key touchpoints and opportunities for improvement across the entire shopping journey."
+        "title": "Journey mapping against friction",
+        "text": "Six stages from inspiration to aftercare, with the thought, the friction and the design response for each, so the layout work had a reason attached to every block."
       },
       {
-        "title": "Interactive Prototypes",
-        "text": "Interactive prototypes were developed to test user flows, navigation patterns, and key interactions before final implementation."
+        "title": "Prototype and task testing",
+        "text": "Prototypes were tested with the personas' own questions, such as which tent fits two people and a hatchback, rather than with a generic browse task."
       },
       {
-        "title": "Usability Testing",
-        "text": "Multiple rounds of usability testing were conducted with target users to identify pain points and validate design decisions throughout the development process."
+        "title": "A spec-sheet visual system",
+        "text": "Sand and charcoal, monospaced labels, ruled tables. The interface borrows the language of a gear spec sheet, because that is what the buyer is already reading."
       }
     ],
     "features": [
       {
-        "title": "Product Discovery",
-        "text": "Intuitive category navigation and advanced filtering options by activity, season, weight, and price for easy product discovery."
+        "title": "Filters for the numbers that decide",
+        "text": "Capacity, season and packed weight, instead of the usual colour and price only."
       },
       {
-        "title": "Mobile-First Design",
-        "text": "Optimized for 85% mobile traffic with touch-friendly interfaces, fast loading, and progressive web app experience."
+        "title": "Compare tray",
+        "text": "Three products held side by side in a persistent tray, so the comparison stops requiring memory or tabs."
       },
       {
-        "title": "Streamlined Checkout",
-        "text": "Simplified checkout process with multiple payment options, guest checkout, and saved preferences for repeat customers."
+        "title": "Product page anatomy",
+        "text": "Scale reference, weight and packed size in the first screen, field reviews sorted by conditions, warranty inside the buy box."
       },
       {
-        "title": "Product Details",
-        "text": "Comprehensive product information with high-quality images, 360° views, detailed specs, and authentic customer reviews."
+        "title": "Guest checkout",
+        "text": "Shipping estimate in the cart, guest path first, express wallets before card, and a setup guide attached to the receipt."
       }
     ],
     "outcomes": [
@@ -730,14 +761,9 @@
       }
     ],
     "learnings": [
-      "35% increase in mobile conversions",
-      "28% reduction in cart abandonment",
-      "Improved user satisfaction scores",
-      "Faster checkout completion times",
-      "Importance of mobile optimization",
-      "Value of comprehensive product information",
-      "Impact of streamlined checkout process",
-      "Benefits of consistent design system"
+      "For considered purchases, the spec table is the interface.",
+      "Personas only earn their place when they change a layout decision.",
+      "Removing an objection at the point it appears beats answering it in an FAQ."
     ],
     "gallery": [
       {
@@ -755,58 +781,74 @@
     ]
   },
   "dcticket": {
-    "overview": "DC Ticket is a mobile application designed to simplify the process of finding, contesting, and paying parking tickets in Washington DC. The app provides a user-friendly interface that helps citizens manage their parking violations efficiently.",
+    "overview": "A parking ticket in Washington DC is not one task. It is a paper notice, a portal, a phone line, a mailed appeal and a hearing, each with its own vocabulary and deadline. DC Ticket is a mobile concept that puts all of it behind one guided flow: look it up, understand it, decide, then watch the decision arrive.",
     "role": "UX/UI Designer",
     "timeline": "2 Months",
-    "tools": "Figma, Google Analytics",
+    "tools": "User interviews, Low-fidelity wireframes, Figma prototyping, Usability testing",
     "challenges": [
       {
-        "title": "Fragmented Information",
-        "problem": "Users had to visit multiple websites and use different systems to find, contest, and pay parking tickets, creating confusion and frustration.",
-        "solutionTitle": "Unified Dashboard",
-        "solution": "Created a single dashboard that shows all tickets, their statuses, and provides unified actions for contesting, paying, or viewing details."
+        "title": "The ticket arrives as paper",
+        "problem": "Citation number, issue time, meter number, amount and deadline are printed in small type on a slip that lives on a windscreen. Typing that number correctly is the first thing the current process asks of a driver.",
+        "solutionTitle": "Scan, or search by plate",
+        "solution": "The lookup accepts a photo of the citation or a plate search, then confirms the record with the photo taken by the officer, the location and the amount, before asking for anything else."
       },
       {
-        "title": "Complex Contest Process",
-        "problem": "The current process to contest a ticket was confusing, required multiple steps, and users often abandoned the process midway.",
-        "solutionTitle": "Simplified Contest Flow",
-        "solution": "Implemented a step-by-step guided contest process with clear instructions, progress tracking, and easy evidence upload."
+        "title": "Contesting has rules nobody explains",
+        "problem": "Photos of the sign, the meter, a valid permit, proof of sale: the evidence that decides an appeal is never listed where the driver can see it before they start, so most disputes are abandoned or badly prepared.",
+        "solutionTitle": "The reason selects the checklist",
+        "solution": "Choosing a reason, such as an unreadable sign, a valid permit or a vehicle mismatch, generates the exact evidence list for that reason. The driver never guesses what counts as proof, and the reviewer receives a complete file."
+      },
+      {
+        "title": "Paying feels like giving up",
+        "problem": "Drivers hesitate because it is not clear whether paying closes the right to contest, or what happens to the amount while a dispute is open.",
+        "solutionTitle": "Two explicit paths",
+        "solution": "Contest and pay are presented as two separate, clearly labelled paths, with the deadline as a countdown and a plain statement of what each path does to the amount and to the right to appeal."
+      },
+      {
+        "title": "Then it goes quiet",
+        "problem": "Once an appeal is filed, status lives in an adjudication queue with no notification until a decision letter arrives, sometimes weeks later.",
+        "solutionTitle": "A visible status chain",
+        "solution": "Filed, under review, decision, resolve: four states with the stated window and a countdown, plus a notification at each change, so waiting becomes visible instead of silent."
       }
     ],
     "process": [
       {
-        "title": "Research Methodology",
-        "text": "To understand the pain points and needs of users dealing with parking tickets, I conducted:"
+        "title": "Mapping the systems, not the screens",
+        "text": "I started by mapping every channel a driver touches for one ticket: the paper notice, the portal, the phone line, mail and the hearing. The design problem was the switching between them."
       },
       {
-        "title": "Low-Fidelity Exploration",
-        "text": "The wireframing phase focused on establishing the core layout and interaction patterns before committing to visual design elements."
+        "title": "Interviews with people who had paid one",
+        "text": "Drivers described the same three moments: reading the slip, deciding whether to fight it, and waiting afterwards. Those three moments became the spine of the app."
       },
       {
-        "title": "Interactive Prototypes",
-        "text": "Using Figma, we created interactive prototypes to test key user flows before investing in high-fidelity designs."
+        "title": "Low-fidelity first",
+        "text": "Paper and greyscale screens kept the argument on structure: one card that answers amount, deadline and evidence, with pay and contest as equal, explicit choices."
       },
       {
-        "title": "Testing Methodology",
-        "text": "We conducted moderated usability tests with 12 participants representing our target demographics to identify areas for improvement."
+        "title": "Testing the contest flow",
+        "text": "Prototypes were tested on the decision to contest, not on navigation. The measure was whether a participant could name the evidence they would need before starting."
       }
     ],
     "features": [
       {
-        "title": "Ticket Management",
-        "text": "View all parking tickets in one place with clear status indicators and important details."
+        "title": "Ticket card",
+        "text": "Violation, amount, location, officer photo and a deadline countdown on one screen, with the evidence requirement stated before the choice."
       },
       {
-        "title": "Easy Contesting",
-        "text": "Step-by-step process to contest tickets with guided form filling and evidence upload."
+        "title": "Guided contest",
+        "text": "Reason, evidence checklist, review and submission, with a case number and receipt returned instantly."
       },
       {
-        "title": "Secure Payments",
-        "text": "Multiple payment options with encryption and confirmation receipts."
+        "title": "Status tracker",
+        "text": "Four states with the stated review window, so the driver knows what is happening without calling."
       },
       {
-        "title": "Notifications",
-        "text": "Real-time updates about ticket status, payment reminders, and contest outcomes."
+        "title": "Payment and receipt",
+        "text": "Amount, method, receipt and a reminder before the next deadline, kept separate from an open dispute."
+      },
+      {
+        "title": "Accessible language",
+        "text": "Plain-language violation descriptions, large targets and a layout that holds at increased text size, because the audience includes drivers reading on a kerb."
       }
     ],
     "outcomes": [
@@ -827,14 +869,9 @@
       }
     ],
     "learnings": [
-      "Reduced time to handle tickets by 65%",
-      "Increased contestation rate significantly",
-      "92% of testers preferred it over current options",
-      "Improved user satisfaction scores by 40%",
-      "Value of early and frequent user testing",
-      "Small UI changes impact completion rates",
-      "Importance of designing for emotional states",
-      "Balancing government requirements with UX"
+      "In civic services the flow is the trust: showing the next step removes more anxiety than any reassurance copy.",
+      "A checklist is a kindness when the rules are strict.",
+      "Designing the waiting state is part of designing the service."
     ],
     "gallery": [
       {
