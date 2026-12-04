@@ -46,6 +46,9 @@
   gap: 16px;
   flex-wrap: wrap;
 }
+.filter-list {
+  flex-wrap: wrap;
+}
 .filter-label {
   min-width: 74px;
   font-size: 0.62rem;
