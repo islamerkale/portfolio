@@ -1,3 +1,5 @@
+import { publicAsset } from "../publicAsset";
+
 const modules = [
   {
     title: "Inventory management",
@@ -72,6 +74,144 @@ const notifications = [
   },
 ];
 
+const problems = [
+  {
+    n: "01",
+    problemTitle: "Tasks get missed. Accountability gets lost.",
+    problemText:
+      "Opening and closing tasks are forgotten and managers spend the day chasing the team.",
+    solutionTitle: "Automated task management",
+    solutionText: "Assign, verify and follow up on every daily task automatically.",
+  },
+  {
+    n: "02",
+    problemTitle: "Food waste is eating into your profits.",
+    problemText: "Food expires before it is used and prep quantities are impossible to control.",
+    solutionTitle: "Automated prep & label management",
+    solutionText: "Track every batch with QR codes, automatic expiry dates and FIFO rotation.",
+  },
+  {
+    n: "03",
+    problemTitle: "You don\u2019t know what you have vs. what you should have.",
+    problemText:
+      "Counts are inaccurate and stock discrepancies go unnoticed until the money is gone.",
+    solutionTitle: "Inventory control & reporting",
+    solutionText:
+      "Schedule counts, compare actual against expected stock and report automatically.",
+  },
+  {
+    n: "04",
+    problemTitle: "Managing your team takes too much time.",
+    problemText: "Shift planning is complicated and labour costs are hard to keep under control.",
+    solutionTitle: "Centralized workforce management",
+    solutionText:
+      "Plan shifts, track clock-ins and monitor labour cost and performance in one place.",
+  },
+  {
+    n: "05",
+    problemTitle: "Are your temperature logs always up to date?",
+    problemText: "Manual temperature records are easy to miss and equipment issues go unnoticed.",
+    solutionTitle: "Automated temperature & safety monitoring",
+    solutionText: "IoT sensors and digital logs keep every reading current and inspection-ready.",
+  },
+  {
+    n: "06",
+    problemTitle: "Is every employee following the same standards?",
+    problemText: "You cannot tell who has been trained or what they actually know.",
+    solutionTitle: "Digital training & quiz management",
+    solutionText: "Assign training, run quizzes and track results for every employee.",
+  },
+  {
+    n: "07",
+    problemTitle: "Customer complaints can go unnoticed.",
+    problemText:
+      "Negative Google reviews and guest feedback slip past the team, especially across locations.",
+    solutionTitle: "Review & real-time feedback management",
+    solutionText: "Track Google ratings, review trends and live restroom feedback in one view.",
+  },
+  {
+    n: "08",
+    problemTitle: "You can\u2019t be everywhere at once.",
+    problemText: "Branch performance is hard to compare and standards drift between locations.",
+    solutionTitle: "Centralized operations & analytics",
+    solutionText: "One dashboard for tasks, labour cost and productivity across every location.",
+  },
+];
+
+const wireframes = [
+  {
+    src: "images/inplusone/platform-architecture.jpg",
+    tag: "Architecture",
+    title: "The whole platform on one page",
+    caption:
+      "Field operations on the phone, the management portal on the desktop, and one dock holding the five pillars together.",
+    wide: true,
+  },
+  {
+    src: "images/inplusone/admin-portal.jpg",
+    tag: "Desktop / Admin",
+    title: "Admin dashboard & 14-step setup",
+    caption:
+      "Every metric an owner opens the app for, plus a setup wizard that takes a new location from branding to pay rules.",
+  },
+  {
+    src: "images/inplusone/operations-workforce.jpg",
+    tag: "Desktop / Operations",
+    title: "Operations & workforce modules",
+    caption:
+      "Shift scheduler, inventory table, supplier orders and the master menu, mapped before a single screen was styled.",
+  },
+  {
+    src: "images/inplusone/supervisor-academy.jpg",
+    tag: "Desktop / Supervisor",
+    title: "Supervisor portal, academy & technical tracking",
+    caption:
+      "The supervisor view pairs location KPIs with the training library, temperature logs and review compliance.",
+  },
+  {
+    src: "images/inplusone/mobile-customer.jpg",
+    tag: "Mobile / Customer",
+    title: "Location staff & customer-facing screens",
+    caption:
+      "Task lists, prep scanning and food safety guides sit beside the QR menu, checkout and the post-purchase review ask.",
+  },
+  {
+    src: "images/inplusone/mobile-location-flow.jpg",
+    tag: "Mobile / Flow",
+    title: "A shift, screen by screen",
+    caption:
+      "Task list, scan prep modal, notifications drawer and settings, drawn as one continuous shift rather than isolated screens.",
+  },
+  {
+    src: "images/inplusone/mobile-desktop-flow.jpg",
+    tag: "System map",
+    title: "Where the field meets the office",
+    caption:
+      "What a staff member sees at 7am and what the owner sees at 7pm, connected by the same data.",
+  },
+];
+
+const screens = [
+  {
+    src: "images/inplusone/app-trainings.png",
+    tag: "Academy",
+    title: "Trainings",
+    caption: "Courses, categories and duration in one sortable table.",
+  },
+  {
+    src: "images/inplusone/app-orders.png",
+    tag: "Orders",
+    title: "Order management",
+    caption: "Placed orders by location and supplier, every line item priced.",
+  },
+  {
+    src: "images/inplusone/app-menu.png",
+    tag: "Menu",
+    title: "Menu management",
+    caption: "One master menu with cost, price and margin on each recipe card.",
+  },
+];
+
 export default function InPlusOneExtras() {
   return (
     <section className="case-section ex-block ex-inplus">
@@ -99,6 +239,47 @@ export default function InPlusOneExtras() {
       </div>
 
       <div className="ex-sub">
+        <span className="section-kicker">PROBLEMS &amp; SOLUTIONS</span>
+        <h3>
+          Your restaurant has problems.
+          <br />
+          <span className="serif">We designed the answers.</span>
+        </h3>
+        <p className="ex-lede">
+          From missed tasks and food waste to inconsistent operations and poor visibility, IN+1 was
+          scoped around eight things that actually go wrong in a restaurant day. Every module in the
+          product answers one of them.
+        </p>
+
+        <nav className="ex-jump" aria-label="Jump to a problem">
+          <span className="ex-jump-label">Jump to a problem</span>
+          {problems.map((item) => (
+            <a key={item.n} href={"#inplus-problem-" + item.n}>
+              {item.n}
+            </a>
+          ))}
+        </nav>
+
+        <div className="ex-probs">
+          {problems.map((item) => (
+            <article key={item.n} id={"inplus-problem-" + item.n} className="ex-prob">
+              <div className="ex-prob-head">
+                <span className="ex-prob-num">{item.n}</span>
+                <span className="ex-prob-label">The problem</span>
+              </div>
+              <h4>{item.problemTitle}</h4>
+              <p>{item.problemText}</p>
+              <div className="ex-prob-sol">
+                <span className="ex-prob-label">Our solution</span>
+                <h5>{item.solutionTitle}</h5>
+                <p>{item.solutionText}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+
+      <div className="ex-sub">
         <span className="section-kicker">THE SYSTEM / FOUR PILLARS</span>
         <div className="ex-module-grid">
           {modules.map((module, index) => (
@@ -111,6 +292,53 @@ export default function InPlusOneExtras() {
                 ))}
               </ul>
             </article>
+          ))}
+        </div>
+      </div>
+
+      <div className="ex-sub">
+        <span className="section-kicker">WIREFRAMES / PROTOTYPING</span>
+        <h3>
+          Eight problems, drawn
+          <br />
+          <span className="serif">before anything was styled.</span>
+        </h3>
+        <p className="ex-lede">
+          The first pass was structure, not surface: which modules exist, which screen owns which
+          decision, and how a staff member on a phone and an owner on a desktop stay inside the same
+          system. These are the working wireframes the product was built from.
+        </p>
+
+        <div className="ex-wire-grid">
+          {wireframes.map((wire) => (
+            <figure key={wire.src} className={wire.wide ? "ex-wire ex-wire-wide" : "ex-wire"}>
+              <div className="ex-wire-frame">
+                <img src={publicAsset(wire.src)} alt={wire.title + " wireframe"} loading="lazy" />
+              </div>
+              <figcaption>
+                <span className="ex-wire-tag">{wire.tag}</span>
+                <strong>{wire.title}</strong>
+                <span className="ex-wire-caption">{wire.caption}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+
+      <div className="ex-sub">
+        <span className="section-kicker">THE BUILT PRODUCT / SCREENS</span>
+        <div className="ex-screens">
+          {screens.map((screen) => (
+            <figure key={screen.src} className="ex-screen">
+              <div className="ex-wire-frame">
+                <img src={publicAsset(screen.src)} alt={screen.title + " screen"} loading="lazy" />
+              </div>
+              <figcaption>
+                <span className="ex-wire-tag">{screen.tag}</span>
+                <strong>{screen.title}</strong>
+                <span className="ex-wire-caption">{screen.caption}</span>
+              </figcaption>
+            </figure>
           ))}
         </div>
       </div>
@@ -138,7 +366,7 @@ export default function InPlusOneExtras() {
             {result.map((bar) => (
               <div key={bar.label} className="ex-bar-wrap">
                 <span className="ex-bar-value">{bar.value}%</span>
-                <div className="ex-bar" style={{ height: `${bar.value}%` }} />
+                <div className="ex-bar" style={{ height: bar.value + "%" }} />
                 <span className="ex-bar-label">{bar.label}</span>
               </div>
             ))}
