@@ -1,0 +1,346 @@
+/* Livolab: calm wellness editorial */
+.ex-livo {
+  --lv-ink: #2f3a2b;
+  --lv-sage: #6f7d5f;
+  --lv-cream: #f7f5ec;
+  --lv-line: #e2dfcd;
+}
+.ex-livo h2 {
+  color: var(--lv-ink);
+}
+.lv-label {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--lv-sage);
+  margin-bottom: 14px;
+}
+.lv-purpose {
+  margin-top: 40px;
+  padding: 30px 32px;
+  background: var(--lv-cream);
+  border-radius: 16px;
+}
+.lv-purpose p {
+  max-width: 62ch;
+  margin: 0;
+  color: #4a5343;
+  line-height: 1.75;
+}
+.lv-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+.lv-roles span {
+  padding: 7px 15px;
+  border: 1px solid #cfd5bf;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lv-sage);
+  background: #fff;
+}
+.lv-pains {
+  margin-top: 46px;
+  border-top: 1px solid var(--lv-line);
+}
+.lv-pains article {
+  display: grid;
+  grid-template-columns: 46px 1fr 160px;
+  gap: 22px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--lv-line);
+  align-items: start;
+}
+.lv-num {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--lv-sage);
+}
+.lv-pains h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--lv-ink);
+  line-height: 1.35;
+}
+.lv-pains p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: #5f665a;
+}
+.lv-cost {
+  justify-self: end;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8f7d;
+  text-align: right;
+  padding-top: 4px;
+}
+.lv-quiz {
+  margin-top: 56px;
+}
+.lv-quiz-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.lv-quiz-note {
+  font-size: 0.68rem;
+  color: #8a8f7d;
+}
+.lv-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+.lv-step {
+  position: relative;
+  padding: 20px 16px 26px;
+  background: #fff;
+  border: 1px solid var(--lv-line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.lv-step.is-branch {
+  border-color: #b9c3a6;
+  box-shadow: inset 0 0 0 1px #eef0e5;
+}
+.lv-step-n {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 0.95rem;
+  color: #a7ae98;
+}
+.lv-step h4 {
+  margin: 8px 0 14px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--lv-ink);
+  min-height: 2.6em;
+}
+.lv-answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.lv-answers em {
+  font-style: normal;
+  font-size: 0.6rem;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--lv-cream);
+  color: #6c7462;
+}
+.lv-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--lv-sage);
+}
+.lv-routes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.lv-route {
+  padding: 22px;
+  border-radius: 14px;
+  background: var(--lv-cream);
+  border: 1px solid var(--lv-line);
+}
+.lv-route.is-safe {
+  background: #eef2e4;
+}
+.lv-route.is-hybrid {
+  background: #f3efe3;
+}
+.lv-route-tag {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #9aa287;
+}
+.lv-route-cond {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.72rem;
+  color: #6c7462;
+}
+.lv-route strong {
+  display: block;
+  margin: 6px 0 8px;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--lv-ink);
+}
+.lv-route p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: #5f665a;
+}
+.lv-ladder {
+  margin-top: 56px;
+}
+.lv-table {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.lv-table article {
+  padding: 24px 22px;
+  border: 1px solid var(--lv-line);
+  border-radius: 14px;
+  background: #fff;
+}
+.lv-table article.is-popular {
+  border-color: var(--lv-sage);
+}
+.lv-table header h3 {
+  margin: 0;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: var(--lv-ink);
+}
+.lv-flag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--lv-sage);
+  color: #fff;
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.lv-fit {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: #8a8f7d;
+}
+.lv-table dl {
+  margin: 18px 0 0;
+  border-top: 1px solid var(--lv-line);
+}
+.lv-table dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #f1efe4;
+  font-size: 0.78rem;
+}
+.lv-table dt {
+  color: #9aa287;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.6rem;
+  padding-top: 2px;
+}
+.lv-table dd {
+  margin: 0;
+  color: var(--lv-ink);
+  text-align: right;
+}
+.lv-plan-note {
+  margin: 16px 0 0;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  color: #8a8f7d;
+}
+.lv-journey {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--lv-line);
+}
+.lv-track {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  position: relative;
+}
+.lv-track::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  top: 5px;
+  height: 1px;
+  background: var(--lv-line);
+}
+.lv-node {
+  position: relative;
+  padding-top: 22px;
+}
+.lv-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #b9c3a6;
+}
+.lv-node.is-decided .lv-dot,
+.lv-node.is-committed .lv-dot,
+.lv-node.is-retained .lv-dot {
+  background: var(--lv-sage);
+  border-color: var(--lv-sage);
+}
+.lv-place {
+  display: block;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lv-ink);
+}
+.lv-node p {
+  margin: 6px 0 8px;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: #777d6c;
+}
+.lv-node em {
+  font-style: normal;
+  font-size: 0.6rem;
+  color: #b3b8a5;
+}
+@media (max-width: 900px) {
+  .lv-steps,
+  .lv-routes,
+  .lv-table {
+    grid-template-columns: 1fr;
+  }
+  .lv-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lv-track::before {
+    display: none;
+  }
+  .lv-pains article {
+    grid-template-columns: 34px 1fr;
+  }
+  .lv-cost {
+    grid-column: 2;
+    justify-self: start;
+    text-align: left;
+  }
+}
