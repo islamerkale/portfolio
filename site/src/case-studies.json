@@ -368,16 +368,16 @@
     ],
     "gallery": [
       {
-        "src": "/images/case-studies/inplus-0.jpg",
-        "alt": "Wireframe 1"
+        "src": "/images/inplusone/app-menu.png",
+        "alt": "Menu management: one master menu, with cost and margin on every card"
       },
       {
-        "src": "/images/case-studies/inplus-1.jpg",
-        "alt": "IN+ Dashboard Preview"
+        "src": "/images/inplusone/app-orders.png",
+        "alt": "Order management: placed orders by location and supplier"
       },
       {
-        "src": "/images/case-studies/inplus-2.jpg",
-        "alt": "Design 2"
+        "src": "/images/inplusone/app-trainings.png",
+        "alt": "Academy: trainings, categories and duration in one table"
       }
     ]
   },
